@@ -10,6 +10,7 @@ const APP = dirname(fileURLToPath(import.meta.url));
 // Fixed allow-list of routes: no user-supplied paths ever reach the filesystem.
 const ROUTES = {
   '/': [join(APP, 'public', 'index.html'), 'text/html; charset=utf-8'],
+  '/about.html': [join(APP, 'public', 'about.html'), 'text/html; charset=utf-8'],
   '/api/records': [join(APP, 'data', 'records.json'), 'application/json; charset=utf-8'],
 };
 const port = +arg('port', process.env.PORT ?? '3000');

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About EndoEvidence</title>
+<style>
+  body { margin: 0; background: #fafafa; color: #1f2328; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 16px 0 8px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 6px; }
+  a { color: #0b57d0; }
+  a:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+  .notice { background: #fff4e5; border-left: 5px solid #b25e00; padding: 12px 16px; margin: 20px 0; }
+  .notice p { margin: 0; }
+  ol.sources { font-size: 0.92rem; padding-left: 1.4em; }
+  sup a { text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; Back to the evidence table</a></p>
+  <h1>About EndoEvidence</h1>
+
+  <div class="notice" role="note">
+    <p><strong>This is not medical advice.</strong> EndoEvidence cannot diagnose anyone and does not recommend any test. If you have symptoms, please talk to a clinician.</p>
+  </div>
+
+  <h2>Why diagnosis takes years</h2>
+  <p>Endometriosis affects roughly 1 in 10 women of reproductive age, about 190 million people worldwide.<sup><a href="#s1">[1]</a></sup> On average it takes 6.8 years to get a diagnosis, ranging from 1.5 to 11.4 years depending on the country.<sup><a href="#s2">[2]</a></sup></p>
+
+  <h2>Why a non-invasive test matters</h2>
+  <p>Confirming endometriosis has long relied on keyhole surgery (laparoscopy). Scans find some forms of the disease but not all of it.<sup><a href="#s3">[3]</a></sup> A reliable blood, saliva or urine test could shorten the wait. Researchers have studied many candidates: the last major review of blood tests covered 141 studies and 122 markers and found none accurate enough for clinical use, and its search ended in 2015.<sup><a href="#s4">[4]</a></sup></p>
+
+  <h2>What this evidence map is</h2>
+  <p>EndoEvidence collects public PubMed abstracts on non-invasive endometriosis tests and uses AI to pull the key numbers into one searchable table. It is for researchers and test developers who need to see what has already been studied. It uses no patient data.</p>
+
+  <h2>How to read a row</h2>
+  <ul>
+    <li><strong>Sensitivity:</strong> of the people who have endometriosis, the share the test correctly flagged.</li>
+    <li><strong>Specificity:</strong> of the people who do not have it, the share the test correctly cleared.</li>
+    <li><strong>Sample size:</strong> how many people with and without the disease were in the study; small studies are less reliable.</li>
+    <li><strong>Reference standard:</strong> the method used to confirm who truly had endometriosis, usually surgery.</li>
+  </ul>
+
+  <h2>What it cannot tell you</h2>
+  <ul>
+    <li>Which test is best. Studies differ in patients, settings and methods, so rows are not directly comparable.</li>
+    <li>Anything the abstract left out. Missing values stay blank.</li>
+    <li>Whether a number is right. AI extraction makes mistakes, so check each row against its linked abstract.</li>
+    <li>Whether a result would hold in other populations. Many markers were reported by a single study.<sup><a href="#s4">[4]</a></sup></li>
+  </ul>
+
+  <h2>Sources</h2>
+  <ol class="sources">
+    <li id="s1">World Health Organization, Endometriosis fact sheet. <a href="https://www.who.int/news-room/fact-sheets/detail/endometriosis">who.int</a></li>
+    <li id="s2">Fryer et al. 2024, scoping review of diagnostic delay. <a href="https://eprints.whiterose.ac.uk/id/eprint/218778/">eprints.whiterose.ac.uk</a></li>
+    <li id="s3">Cochrane review, imaging tests for endometriosis (2016). <a href="https://www.cochrane.org/evidence/CD009591_imaging-tests-non-invasive-diagnosis-endometriosis">cochrane.org</a></li>
+    <li id="s4">Nisenblat et al. 2016, Cochrane review of blood biomarkers. <a href="https://pubmed.ncbi.nlm.nih.gov/27132058/">pubmed.ncbi.nlm.nih.gov</a></li>
+  </ol>
+</main>
+</body>
+</html>

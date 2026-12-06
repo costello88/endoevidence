@@ -22,11 +22,13 @@ A researcher planning a biomarker study must rely on an old synthesis or repeat 
 
 1. Searches PubMed through the public NCBI E-utilities interface.
 2. Sends each abstract to Claude with one fixed prompt that returns structured fields plus a verbatim supporting quote. Claude must use only the abstract and leave a field blank instead of guessing.
-3. Serves the results as a searchable, filterable table on a local web page.
+3. Serves the results as a searchable, filterable table, with a detail panel per study and CSV download of the current view.
 
-The current table holds 60 abstracts retrieved on 6 December 2026: the top 60 by relevance of 187 PubMed records matching a fixed query. It is a sample, not yet a complete map.
+A live demo is at https://costello88.github.io/endoevidence/. It also has a "Replicated biomarkers" view, which counts studies per AI-extracted marker name (a raw count, not a meta-analysis), and a plain-language About page. These features and two fixes noted in section 3 were added after the evaluation and are not covered by it.
 
-The verbatim quote is the main design decision: every number sits next to the sentence it came from, so a reader can check a row in seconds. The code checks that each quote appears word for word in the abstract, or marks the row unverified. All 60 rows pass. That shows the quote is real, not that the numbers are right.
+The table holds 60 abstracts retrieved on 6 December 2026: the top 60 by relevance of 187 PubMed records matching a fixed query. It is a sample, not a complete map.
+
+The verbatim quote is the main design decision: every number sits next to the sentence it came from, so a reader can check a row in seconds. The code checks that each quote appears word for word in the abstract, or marks the row unverified. All 60 rows pass, which shows the quote is real, not that the numbers are right.
 
 **How Claude Code was used.** The whole project was built with Claude Code. One manager session started five parallel agent sessions (research, MVP, evaluation, pitch, writeup), each writing its own files in a shared folder. Inside the product, extraction runs through the `claude -p` headless command line (the `sonnet` model setting, single turn, no tools). No model was trained or fine-tuned.
 
@@ -34,11 +36,11 @@ The verbatim quote is the main design decision: every number sits next to the se
 
 **Test set.** 30 PubMed abstracts, hand-picked to cover easy, hard and trap cases: 22 diagnostic accuracy studies and 8 that are not. The gold labels were drafted by AI (Claude) and have not yet been reviewed by a domain expert, so the results measure agreement with an AI-drafted answer key. One record moves a metric by 3 to 5 points.
 
-**Baseline.** A regular-expression extractor that looks for patterns such as "sensitivity of 85%": the cheap alternative a developer would try first.
+**Baseline.** A regular-expression extractor: the cheap alternative a developer would try first.
 
 **Scoring.** Sensitivity and specificity must be within 1 point of gold; counts and sample type must match exactly; where gold is blank, only a blank is correct.
 
-**Two runs.** We ran EndoEvidence twice on the same abstracts with the same prompt and model. The runs disagree: 12 of 180 scored fields changed, in 7 of 30 records. We report the range.
+**Two runs.** We ran EndoEvidence twice with the same prompt and model. The runs disagree: 12 of 180 scored fields changed, in 7 of 30 records. We report the range.
 
 | Metric | Regex baseline | EndoEvidence (two runs) |
 |---|---|---|
@@ -52,14 +54,14 @@ The verbatim quote is the main design decision: every number sits next to the se
 | Biomarker names, F1 | 53% | 93-96% |
 | Total errors | 51 | 10-19 |
 
-**What the numbers say.** The clear gain over regex is in biomarker names and participant counts. Specificity is probably better, but the difference is not proven at this sample size. Sensitivity and study-type classification show no clear gain: when an abstract states one sensitivity with a percent sign, a regex finds it.
+**What the numbers say.** The clear gain over regex is in biomarker names and participant counts. Specificity is probably better, but not proven at this sample size. Sensitivity and study-type classification show no clear gain: when an abstract states one sensitivity with a percent sign, a regex finds it.
 
 **Where EndoEvidence fails, across both runs.**
 
-- **Saliva filed as "other"** (3 errors, repeat run only). The prompt never names saliva, so a saliva filter would lose those papers. Cheap to fix.
-- **Numbers filled in on a non-diagnostic paper** (4 errors, repeat run only). A paper on a marker for sepsis after surgery was correctly flagged as not diagnostic, but its 88% and 90% were still entered. The table should hide values when that flag is false.
+- **Saliva filed as "other"** (3 errors, repeat run only). The prompt never named saliva. Fixed after the evaluation, not re-scored.
+- **Numbers filled in on a non-diagnostic paper** (4 errors, repeat run only). A paper on a marker for sepsis after surgery was correctly flagged as not diagnostic, but its 88% and 90% were still entered. The table now shows such rows as "n/a".
 - **Wrong case count** (both runs): 153 reported where the test targets a subtype with 16 cases. A result from 16 women then looks like a large study. This is the most misleading error found.
-- **Best marker kept, weaker one dropped** (2 errors per run). Where two markers are reported side by side, the better performer is kept, so the map looks more optimistic than the literature.
+- **Best marker kept, weaker one dropped** (2 errors per run). Of two markers reported side by side, the better one is kept, so the map looks more optimistic than the literature.
 - **Imaging and subtype studies marked non-diagnostic** (4 to 5 errors per run). These test for a feature within women who already have endometriosis, so the gold label is itself debatable.
 
 The baseline's typical failure is a confident wrong number. EndoEvidence's is a blank, a wrong category or a flattering choice of headline result.
@@ -70,12 +72,12 @@ The baseline's typical failure is a confident wrong number. EndoEvidence's is a 
 - **Gold labels are AI-drafted and unverified**, and the test set is small and hand-picked.
 - **Labeller and system are the same model family.** Claude wrote the gold labels and Claude does the extraction, so shared blind spots count as agreement. The scores are probably optimistic.
 - **Not a held-out test.** The gold labels and labelling rules sat in the shared project folder while the extraction prompt was being written.
-- **Results vary between runs**, and each abstract is reduced to one headline test chosen by the model.
+- **Results vary between runs**, and each abstract is reduced to one test chosen by the model.
 - **Research use only.** The table does not diagnose, screen or triage anyone and must not be used for decisions about an individual patient.
 - **No quality appraisal.** Sorting rows by sensitivity would compare studies that are not comparable.
 - **Bias in the source literature.** A meta-analysis found Black women less likely than White women to be diagnosed with endometriosis (odds ratio 0.49) [8]; whether that reflects biology or unequal access to diagnosis is unresolved. Most blood biomarkers have been assessed by one or a few studies [5].
 
-**Privacy.** Only public PubMed abstracts are processed. No patient data, no personal data.
+**Privacy.** Only public PubMed abstracts are processed. No patient or personal data.
 
 **Human oversight.** Language-model extraction should not be used unchecked: one published test found Claude 2 96.3% accurate on 10 articles and still concluded that human verification remains essential [9]. Every row carries its quote and PubMed link; the table is a first draft for an expert to check.
 
@@ -83,18 +85,18 @@ The baseline's typical failure is a confident wrong number. EndoEvidence's is a 
 
 **Users.** Academic endometriosis labs scoping prior work; diagnostics developers benchmarking a candidate test; guideline and health-technology-assessment groups watching for new evidence. These are assumptions: we have interviewed none of them.
 
-**Buyer and market.** The paying market is small and specialist, and we have no sourced count of it. The realistic path is an open, grant-funded resource, with paid curation for diagnostics companies as a possible second step.
+**Buyer and market.** The paying market is small and specialist, and we have no sourced count of it. The realistic path is an open, grant-funded resource, with paid curation for diagnostics companies as a possible later step.
 
-**Competition.** General review tools (Covidence, Rayyan, ASReview, Elicit) help a team run its own review. None ships a diagnostic-accuracy schema or a maintained endometriosis dataset. Our search found no living systematic review of endometriosis diagnostics, which is not proof that none exists.
+**Competition.** General review tools (Covidence, Rayyan, ASReview, Elicit) help a team run its own review. None ships a diagnostic-accuracy schema or a maintained endometriosis dataset. We found no living systematic review of endometriosis diagnostics, which is not proof that none exists.
 
 **Regulatory position.** The tool summarizes literature for researchers, takes no patient data and gives no patient-specific output, so we intend it as a research-use tool, not a medical device. This is our reading, not legal advice. Recommending tests for an individual patient could make it a device under FDA's clinical decision support guidance [10]; we do not plan that.
 
-**Workflow fit.** Researchers already extract into spreadsheets; this gives them a pre-filled sheet to correct.
+**Workflow fit.** Researchers already extract into spreadsheets; the CSV download gives them a pre-filled sheet to correct.
 
 **Next steps.**
 
 1. Expert review of the gold set, then re-scoring on a fresh held-out set with two human labellers.
-2. Fix the saliva rule and hide values on non-diagnostic rows.
+2. Re-run the evaluation on the current prompt and data.
 3. One row per test, so weaker markers are not dropped.
 4. Full-text extraction for open-access papers.
 5. Scheduled re-runs of the search, and interviews with potential users.
