@@ -1,0 +1,17 @@
+{
+  "pmid": "38320163",
+  "title": "Validation of a Salivary miRNA Signature of Endometriosis - Interim Data.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "109-miRNA saliva signature"
+  ],
+  "sample_type": "saliva",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 96.2,
+  "specificity": 95.1,
+  "reference_standard": null,
+  "evidence_quote": "the 109-miRNA saliva diagnostic signature for endometriosis had a sensitivity of 96.2% (95% confidence interval [CI], 93.7 to 97.3%), specificity of 95.1% (95% CI, 85.2 to 99.1%)",
+  "quote_verified": true
+}

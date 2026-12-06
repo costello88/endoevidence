@@ -1,0 +1,17 @@
+{
+  "pmid": "25766661",
+  "title": "Interobserver agreement and accuracy of non-invasive diagnosis of endometriosis by transvaginal sonography.",
+  "year": 2015,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "transvaginal sonography (TVS)"
+  ],
+  "sample_type": "imaging",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "CONCLUSIONS: TVS is a highly accurate and reproducible method for non-invasive diagnosis of DIE by well-trained professionals.",
+  "quote_verified": true
+}

@@ -1,0 +1,203 @@
+{
+  "_notice": "AI-DRAFTED LABELS, PENDING HUMAN EXPERT VERIFICATION. Labelled by Claude (validation agent) on 2026-12-06 from PubMed abstracts only (no full text). Not checked by a clinician. See eval/REVIEW.md for the labels most likely to be wrong.",
+  "_conventions": "See eval/REVIEW.md. `also_accept` is NOT part of the shared record contract: it lists pre-registered alternative answers the scorer also counts as correct where the abstract is genuinely ambiguous (scalars: list of values, null allowed; biomarkers: alternate names per gold biomarker). reference_standard and evidence_quote are labelled but not scored.",
+  "records": [
+    {
+      "pmid": "35160066", "title": "Salivary MicroRNA Signature for Diagnosis of Endometriosis.", "year": 2022,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miRNA signature"], "sample_type": "saliva",
+      "n_cases": 153, "n_controls": 47, "sensitivity": 96.7, "specificity": 100, "reference_standard": null,
+      "evidence_quote": "The respective sensitivity, specificity, and AUC for the diagnostic miRNA signature were 96.7%, 100%, and 98.3%.",
+      "also_accept": { "biomarkers": { "miRNA signature": ["miRNA"] } }
+    },
+    {
+      "pmid": "41147827", "title": "Validation of a Saliva Micro-RNA Signature for Endometriosis.", "year": 2025,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miRNA signature"], "sample_type": "saliva",
+      "n_cases": null, "n_controls": null, "sensitivity": 97.3, "specificity": 94.1, "reference_standard": "imaging and/or laparoscopy and/or histology",
+      "evidence_quote": "a sensitivity of 97.3% (95% CI, 96.4 to 98.0%), a specificity of 94.1% (95% CI, 91.0 to 96.4%)",
+      "also_accept": { "biomarkers": { "miRNA signature": ["miRNA", "micro-RNA"] } }
+    },
+    {
+      "pmid": "38677096", "title": "Saliva-based microRNA diagnostic signature for the superficial peritoneal endometriosis phenotype.", "year": 2024,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miRNA signature"], "sample_type": "saliva",
+      "n_cases": 16, "n_controls": null, "sensitivity": 100, "specificity": 100, "reference_standard": "laparoscopy and/or MRI",
+      "evidence_quote": "After validation, the best model, representing the most accurate signature had a 100 % sensitivity, specificity, and AUC.",
+      "also_accept": { "biomarkers": { "miRNA signature": ["miRNA"] }, "n_controls": [137] }
+    },
+    {
+      "pmid": "42574934", "title": "Salivary microRNA testing for endometriosis: clinical evaluation in an endometriosis center.", "year": 2026,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["Endotest"], "sample_type": "saliva",
+      "n_cases": 120, "n_controls": null, "sensitivity": 78, "specificity": 33, "reference_standard": "laparoscopy",
+      "evidence_quote": "preoperative Endotest© showed an accuracy of 73%, with sensitivity of 78% and specificity of 33% in this highly preselected patient cohort.",
+      "also_accept": { "biomarkers": { "Endotest": ["miRNA"] }, "n_controls": [14] }
+    },
+    {
+      "pmid": "37409787", "title": "Serum HSF1 is upregulated in endometriosis patients and serves as a potential diagnostic biomarker.", "year": 2023,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["HSF1"], "sample_type": "blood",
+      "n_cases": 92, "n_controls": 52, "sensitivity": 91.3, "specificity": 63.46, "reference_standard": null,
+      "evidence_quote": "good diagnostic function for serum HSF1 (AUC: 0.857, sensitivity: 91.30%, specificity: 63.46%)",
+      "also_accept": { "biomarkers": { "HSF1": ["heat shock transcription factor 1"] } }
+    },
+    {
+      "pmid": "41226430", "title": "Serum Galectin-1 as a Diagnostic Biomarker in Endometriosis: A Prospective Longitudinal Study.", "year": 2025,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["Galectin-1"], "sample_type": "blood",
+      "n_cases": 80, "n_controls": 15, "sensitivity": 91.3, "specificity": 46.7, "reference_standard": null,
+      "evidence_quote": "high sensitivity (91.3%) and excellent negative predictive value (96.8%) but low specificity (46.7%) at a study-derived threshold (>14.06 ng/mL)",
+      "also_accept": { "biomarkers": { "Galectin-1": ["Gal-1"] } }
+    },
+    {
+      "pmid": "37509088", "title": "Development and Validation of an Endometriosis Diagnostic Method Based on Serum Biomarkers and Clinical Variables.", "year": 2023,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["CA125", "BDNF"], "sample_type": "blood",
+      "n_cases": null, "n_controls": null, "sensitivity": 46.2, "specificity": 100, "reference_standard": "laparoscopy with histological verification",
+      "evidence_quote": "In Study 2, the IVD test demonstrated sensitivity and specificity values of 46.2% (25.5-66.8%) and 100% (86.7-100%), respectively."
+    },
+    {
+      "pmid": "35366691", "title": "miR-424-5p combined with miR-17-5p has high diagnostic efficacy for endometriosis.", "year": 2023,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miR-17-5p", "miR-424-5p"], "sample_type": "blood",
+      "n_cases": 80, "n_controls": 80, "sensitivity": 93.8, "specificity": 88.7, "reference_standard": "laparoscopy or laparotomy with pathological examination",
+      "evidence_quote": "the AUC of miR-424-5p combined with miR-17-5p was 0.938 and cutoff value was 2.205 (93.8% sensitivity and 88.7% specificity)"
+    },
+    {
+      "pmid": "40053518", "title": "Diagnostic accuracy of plasma microRNA as a potential biomarker for detection of endometriosis.", "year": 2025,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miR-135a", "miR-340"], "sample_type": "blood",
+      "n_cases": 25, "n_controls": 25, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "Sensitivity (SN) of the evaluated miRNAs ranged from 64.0% to 88.0%, while specificity (SP) ranged from 56.0% to 88.0%."
+    },
+    {
+      "pmid": "33601073", "title": "Circulating serum miR-200c and miR-34a-5p as diagnostic biomarkers for endometriosis.", "year": 2021,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miR-200c", "miR-34a-5p"], "sample_type": "blood",
+      "n_cases": null, "n_controls": null, "sensitivity": 100, "specificity": 100, "reference_standard": null,
+      "evidence_quote": "Serum miR-34a-5p and miR-200c had a sensitivity of 78.95 % and 100 % and a specificity of 49.12 % and 100 %, respectively, for the detection of endometriosis.",
+      "also_accept": { "sensitivity": [78.95], "specificity": [49.12] }
+    },
+    {
+      "pmid": "35453583", "title": "Urinary Biomarkers for Detection of Clinical Endometriosis or Adenomyosis.", "year": 2022,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["VDBP", "A1AT", "CA125"], "sample_type": "urine",
+      "n_cases": 33, "n_controls": 19, "sensitivity": 90.9, "specificity": 76.5, "reference_standard": "clinical diagnosis (ultrasound, symptoms, physical examination, serum CA125)",
+      "evidence_quote": "Using three combined biomarkers, serum CA125, urinary VDBP, and A1AT creatinine ratio, provided good detection power (AUC 0.913, p = 0.001, sensitivity 90.9%, specificity 76.5%).",
+      "also_accept": { "biomarkers": { "VDBP": ["vitamin D binding protein"], "A1AT": ["alpha-1 antitrypsin"] }, "sensitivity": [81.8], "sample_type": ["other"] }
+    },
+    {
+      "pmid": "38792407", "title": "Gastrointestinal Myoelectrical Activity (GIMA) Biomarker for Noninvasive Diagnosis of Endometriosis.", "year": 2024,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["GIMA"], "sample_type": "other",
+      "n_cases": 43, "n_controls": 62, "sensitivity": 95, "specificity": 96, "reference_standard": "surgical/histological confirmation",
+      "evidence_quote": "GIMA biomarker threshold scoring demonstrated 95%/91% sensitivity and PPV, 96%/95% specificity and NPV, and a C-statistic of >99%/98%, respectively, for age subsets.",
+      "also_accept": { "biomarkers": { "GIMA": ["gastrointestinal myoelectrical activity", "electroviscerography"] }, "n_cases": [92], "sensitivity": [91], "specificity": [95] }
+    },
+    {
+      "pmid": "37236244", "title": "Evaluation of new biomarkers in stage III and IV endometriosis.", "year": 2023,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["CA-125", "ANXA5"], "sample_type": "blood",
+      "n_cases": 30, "n_controls": 49, "sensitivity": 73, "specificity": 100, "reference_standard": null,
+      "evidence_quote": "when Ca-125 and ANXA5 were evaluated together, it was concluded that the diagnosis of endometriosis could be made with 73% sensitivity and 100% specificity.",
+      "also_accept": { "biomarkers": { "ANXA5": ["Annexin A5"] }, "specificity": [98] }
+    },
+    {
+      "pmid": "38050316", "title": "Diagnostic value of the combination of circulating serum miRNAs and CA125 in endometriosis.", "year": 2023,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["miR-199a", "miR-122", "miR-145*", "miR-141*", "CA125"], "sample_type": "blood",
+      "n_cases": 155, "n_controls": 77, "sensitivity": 81.8, "specificity": 92.6, "reference_standard": null,
+      "evidence_quote": "The model combining miR-199a, miR-122, miR-145*, and miR-141* with the carbohydrate antigen 125 (CA125) exhibited 81.8% sensitivity and 92.6% specificity and an area under the curve of 0.939 for diagnosing endometriosis.",
+      "also_accept": { "biomarkers": { "CA125": ["carbohydrate antigen 125", "cancer antigen 125"] } }
+    },
+    {
+      "pmid": "35341703", "title": "Extracellular vesicle-derived long non-coding RNA as circulating biomarkers for endometriosis.", "year": 2022,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["RP3-399L15.2", "CH507-513H4.6"], "sample_type": "blood",
+      "n_cases": 85, "n_controls": 86, "sensitivity": 80, "specificity": 85.45, "reference_standard": null,
+      "evidence_quote": "Combined expression level of RP3-399L15.2 and CH507-513H4.6 was used to distinguish patients with endometriosis from control participants; the results revealed a sensitivity of 80.00% and specificity of 85.45% at the cut-off point"
+    },
+    {
+      "pmid": "38592313", "title": "Determination of Serum Arginase-1 Concentrations and Serum Arginase Activity for the Non-Invasive Diagnosis of Endometriosis.", "year": 2024,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["Arginase-1"], "sample_type": "blood",
+      "n_cases": 105, "n_controls": 53, "sensitivity": 90, "specificity": 81, "reference_standard": null,
+      "evidence_quote": "The threshold for differentiation between endometriosis patients and healthy non-operated controls was 42.3 ng/mL, with a sensitivity of 90% and specificity of 81%.",
+      "also_accept": { "biomarkers": { "Arginase-1": ["Arg-1", "arginase"] }, "n_controls": [22, 75], "sensitivity": [61], "specificity": [95] }
+    },
+    {
+      "pmid": "39199287", "title": "Diagnostic Value of Menstrual Blood Lipidomics in Endometriosis: A Pilot Study.", "year": 2024,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["PE P-16:0/18:1", "CL 16:0_18:0_22:5_22:6"], "sample_type": "other",
+      "n_cases": 23, "n_controls": 16, "sensitivity": 81, "specificity": 85, "reference_standard": null,
+      "evidence_quote": "Plasmenylphosphatidylethanolamine PE P-16:0/18:1 and cardiolipin CL 16:0_18:0_22:5_22:6 serve as marker lipids in the diagnostic model, exhibiting a sensitivity of 81% and specificity of 85%.",
+      "also_accept": { "biomarkers": { "PE P-16:0/18:1": ["plasmenylphosphatidylethanolamine"], "CL 16:0_18:0_22:5_22:6": ["cardiolipin"] }, "sample_type": ["blood"] }
+    },
+    {
+      "pmid": "2245945", "title": "Serum and peritoneal fluid CA-125 levels in early stage endometriosis.", "year": 1990,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["CA-125"], "sample_type": "blood",
+      "n_cases": 17, "n_controls": 21, "sensitivity": 70.6, "specificity": 71.4, "reference_standard": "laparoscopy",
+      "evidence_quote": "Minimal endometriosis was diagnosed with a 70.6% rate of sensitivity and a 71.4% rate of specificity with 16 U/ml as the upper limit of normal."
+    },
+    {
+      "pmid": "41475653", "title": "Ultrasound as a noninvasive diagnostic tool to detect deep endometriosis using the International Deep Endometriosis Analysis terminology.", "year": 2026,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["transvaginal ultrasound"], "sample_type": "imaging",
+      "n_cases": 923, "n_controls": null, "sensitivity": 95, "specificity": 80, "reference_standard": "laparoscopy (direct visualization)",
+      "evidence_quote": "For DE overall, the diagnostic performance of TVS was as follows: AUC 0.88 (95% confidence interval [CI] 0.85-0.90), sensitivity 95% (95% CI 94%-97%), specificity 80% (95% CI 75%-85%)",
+      "also_accept": { "biomarkers": { "transvaginal ultrasound": ["TVS", "TVUS", "ultrasound"] }, "n_cases": [1140], "n_controls": [259, 42] }
+    },
+    {
+      "pmid": "34241976", "title": "MRI sliding sign: Using MRI to assess rectouterine mobility in pelvic endometriosis.", "year": 2022,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["MRI sliding sign"], "sample_type": "imaging",
+      "n_cases": 29, "n_controls": 14, "sensitivity": 90, "specificity": null, "reference_standard": "transvaginal ultrasound",
+      "evidence_quote": "Consensus MRI had 90% sensitivity (95% CI 73-98%) for pelvic immobility at TVUS (absent sliding sign).",
+      "also_accept": { "biomarkers": { "MRI sliding sign": ["MRI", "magnetic resonance"] }, "n_cases": [null], "n_controls": [null] }
+    },
+    {
+      "pmid": "29158158", "title": "Magnetic Resonance Enterography to Assess Multifocal and Multicentric Bowel Endometriosis.", "year": 2018,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["magnetic resonance enterography"], "sample_type": "imaging",
+      "n_cases": null, "n_controls": null, "sensitivity": 57, "specificity": 89, "reference_standard": "surgery (colorectal resection)",
+      "evidence_quote": "The sensitivity, specificity, positive LR, and negative LR for the diagnosis of multifocal lesions were 0.29 (6/21), 1.00 (23/24), 15.36, and 0.71 for MRI and 0.57 (12/21), 0.89 (23/25), 4.95, and 0.58 for MRE.",
+      "also_accept": { "biomarkers": { "magnetic resonance enterography": ["MRE", "MRI"] }, "n_cases": [47, 21, 14, 11], "n_controls": [24, 25, 36], "sensitivity": [46], "specificity": [92] }
+    },
+    {
+      "pmid": "39684780", "title": "Single-Cell RNA Sequencing of PBMCs Identified Junction Plakoglobin (JUP) as Stratification Biomarker for Endometriosis.", "year": 2024,
+      "is_diagnostic_accuracy_study": true, "biomarkers": ["JUP", "CA125"], "sample_type": "blood",
+      "n_cases": null, "n_controls": null, "sensitivity": 19, "specificity": 100, "reference_standard": null,
+      "evidence_quote": "When combined with CA125 (cancer antigen 125) JUP enhanced the specificity of endometriosis diagnosis from 89.13% (CA125 measured alone) to 100%. While sensitivity remains a challenge at 19%",
+      "also_accept": { "biomarkers": { "JUP": ["junction plakoglobin"], "CA125": ["cancer antigen 125"] } }
+    },
+    {
+      "pmid": "28525302", "title": "Treatment of Endometriosis-Associated Pain with Elagolix, an Oral GnRH Antagonist.", "year": 2017,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "We performed two similar, double-blind, randomized, 6-month phase 3 trials (Elaris Endometriosis I and II [EM-I and EM-II]) to evaluate the effects of two doses of elagolix"
+    },
+    {
+      "pmid": "35717987", "title": "Once daily oral relugolix combination therapy versus placebo in patients with endometriosis-associated pain: two replicate phase 3, randomised, double-blind, studies (SPIRIT 1 and 2).", "year": 2022,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "In these two replicate, phase 3, multicentre, randomised, double-blind, placebo-controlled trials"
+    },
+    {
+      "pmid": "34899597", "title": "Pathogenesis Based Diagnosis and Treatment of Endometriosis.", "year": 2021,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "Understanding the pathophysiology of endometriosis is changing our diagnosis and treatment."
+    },
+    {
+      "pmid": "38505548", "title": "Role of the gut microbiota in the pathogenesis of endometriosis: a review.", "year": 2024,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "In this review, we discuss the diverse mechanisms of endometriosis closely related to the gut microbiota"
+    },
+    {
+      "pmid": "36431203", "title": "Deep Endometriosis and Infertility: What Is the Impact of Surgery?", "year": 2022,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "this review aims to explore the literature on the impact of deep endometriosis surgery on reproductive outcomes and pregnancy rates"
+    },
+    {
+      "pmid": "32143439", "title": "Biomarkers for the Noninvasive Diagnosis of Endometriosis: State of the Art and Future Perspectives.", "year": 2020,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "We selected the papers from Google Academic, PubMed, and CrossRef and reviewed recent articles from the literature"
+    },
+    {
+      "pmid": "32096023", "title": "Diagnostic Value of Circulating MicroRNAs for Endometriosis: a Meta-analysis.", "year": 2020,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "This meta-analysis, which was designed to investigate the diagnostic value of circulating miRNAs for endometriosis, summarizes miRNA articles that met a set of inclusion criteria."
+    },
+    {
+      "pmid": "34338850", "title": "Serial assessment of inflammatory parameters for prediction of septic complications following surgery for colorectal endometriosis : A descriptive, retrospective study.", "year": 2022,
+      "is_diagnostic_accuracy_study": false, "biomarkers": [], "sample_type": null,
+      "n_cases": null, "n_controls": null, "sensitivity": null, "specificity": null, "reference_standard": null,
+      "evidence_quote": "To assess whether C‑reactive protein (CRP), white blood cell count (WBC) and body temperature changes are suitable parameters for the early detection of septic complications following resection of colorectal deep endometriosis (DE)."
+    }
+  ]
+}

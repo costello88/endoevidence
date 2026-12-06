@@ -1,0 +1,17 @@
+{
+  "pmid": "41475653",
+  "title": "Ultrasound as a noninvasive diagnostic tool to detect deep endometriosis using the International Deep Endometriosis Analysis terminology.",
+  "year": 2026,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "transvaginal ultrasound (TVS) using IDEA terminology"
+  ],
+  "sample_type": "imaging",
+  "n_cases": 923,
+  "n_controls": null,
+  "sensitivity": 95,
+  "specificity": 80,
+  "reference_standard": "direct visualization of endometriosis at laparoscopy",
+  "evidence_quote": "AUC 0.88 (95% confidence interval [CI] 0.85-0.90), sensitivity 95% (95% CI 94%-97%), specificity 80% (95% CI 75%-85%), PPV 95% (95% CI 93%-96%), NPV 82% (95% CI 77%-87%).",
+  "quote_verified": true
+}

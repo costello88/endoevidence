@@ -1,0 +1,18 @@
+{
+  "pmid": "34544404",
+  "title": "Can TSH level and premenstrual spotting constitute a non-invasive marker for the diagnosis of endometriosis?",
+  "year": 2021,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "TSH level > 2.5 µlU/ml",
+    "premenstrual spotting"
+  ],
+  "sample_type": "blood",
+  "n_cases": 107,
+  "n_controls": 60,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "surgically confirmed endometriosis",
+  "evidence_quote": "107 women with surgically confirmed endometriosis were compared to 60 without endometriosis (controls). To evaluate the diagnostic accuracy, we considered sensitivity, specificity and predictive values.",
+  "quote_verified": true
+}

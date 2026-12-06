@@ -1,0 +1,17 @@
+{
+  "pmid": "35160066",
+  "title": "Salivary MicroRNA Signature for Diagnosis of Endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "saliva-based miRNA diagnostic signature (109 miRNAs)"
+  ],
+  "sample_type": "saliva",
+  "n_cases": 153,
+  "n_controls": 47,
+  "sensitivity": 96.7,
+  "specificity": 100,
+  "reference_standard": null,
+  "evidence_quote": "The respective sensitivity, specificity, and AUC for the diagnostic miRNA signature were 96.7%, 100%, and 98.3%.",
+  "quote_verified": true
+}

@@ -1,0 +1,21 @@
+{
+  "pmid": "38050316",
+  "title": "Diagnostic value of the combination of circulating serum miRNAs and CA125 in endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "miR-199a",
+    "miR-122",
+    "miR-145*",
+    "miR-141*",
+    "CA125"
+  ],
+  "sample_type": "blood",
+  "n_cases": 155,
+  "n_controls": 77,
+  "sensitivity": 81.8,
+  "specificity": 92.6,
+  "reference_standard": null,
+  "evidence_quote": "The model combining miR-199a, miR-122, miR-145*, and miR-141* with the carbohydrate antigen 125 (CA125) exhibited 81.8% sensitivity and 92.6% specificity and an area under the curve of 0.939 for diagnosing endometriosis.",
+  "quote_verified": true
+}

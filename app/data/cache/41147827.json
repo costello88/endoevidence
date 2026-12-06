@@ -1,0 +1,17 @@
+{
+  "pmid": "41147827",
+  "title": "Validation of a Saliva Micro-RNA Signature for Endometriosis.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "saliva miRNA signature"
+  ],
+  "sample_type": "saliva",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 97.3,
+  "specificity": 94.1,
+  "reference_standard": "imaging, laparoscopic procedure, or both (all controls underwent laparoscopy)",
+  "evidence_quote": "a sensitivity of 97.3% (95% CI, 96.4 to 98.0%), a specificity of 94.1% (95% CI, 91.0 to 96.4%)",
+  "quote_verified": true
+}

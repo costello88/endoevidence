@@ -1,0 +1,19 @@
+{
+  "pmid": "30608536",
+  "title": "Plasma miRNAs Display Limited Potential as Diagnostic Tools for Endometriosis.",
+  "year": 2019,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "miR-155",
+    "miR574-3p",
+    "miR139-3p"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 83,
+  "specificity": 51,
+  "reference_standard": "surgically defined endometriosis (laparoscopy)",
+  "evidence_quote": "Combined, these three miRNAs demonstrated a sensitivity and specificity of 83% and 51%, respectively.",
+  "quote_verified": true
+}

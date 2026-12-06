@@ -1,0 +1,19 @@
+{
+  "pmid": "32046464",
+  "title": "Identification of Serum Biomarkers for Diagnosis of Endometriosis Using Multiplex Immunoassays.",
+  "year": 2020,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "APRIL/TNFSF13",
+    "BRAK/CXCL14",
+    "CA-125"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 71.2,
+  "specificity": 80.8,
+  "reference_standard": null,
+  "evidence_quote": "Combination of APRIL/TNFSF13 and BRAK/CXCL14 with serum CA-125 levels yielded significantly higher sensitivity (71.2%) for detecting endometriosis without compromising specificity (80.8%)",
+  "quote_verified": true
+}

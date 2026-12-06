@@ -1,0 +1,18 @@
+{
+  "pmid": "37236244",
+  "title": "Evaluation of new biomarkers in stage III and IV endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Ca-125",
+    "ANXA5"
+  ],
+  "sample_type": "blood",
+  "n_cases": 30,
+  "n_controls": 49,
+  "sensitivity": 73,
+  "specificity": 100,
+  "reference_standard": null,
+  "evidence_quote": "when Ca-125 and ANXA5 were evaluated together, it was concluded that the diagnosis of endometriosis could be made with 73% sensitivity and 100% specificity.",
+  "quote_verified": true
+}

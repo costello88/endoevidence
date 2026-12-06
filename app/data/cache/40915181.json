@@ -1,0 +1,18 @@
+{
+  "pmid": "40915181",
+  "title": "A machine learning approach towards endometriosis screening using infrared spectra of urine.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "ATR-FTIR spectroscopy of urine",
+    "sensitivity-tuned machine learning algorithm"
+  ],
+  "sample_type": "urine",
+  "n_cases": 50,
+  "n_controls": 50,
+  "sensitivity": 93,
+  "specificity": 57,
+  "reference_standard": null,
+  "evidence_quote": "The sensitivity-tuned algorithm achieved 93 % sensitivity and 57 % specificity, while the specificity-tuned version reached 93 % specificity but only 27 % sensitivity.",
+  "quote_verified": true
+}

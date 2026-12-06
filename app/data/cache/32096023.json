@@ -1,0 +1,15 @@
+{
+  "pmid": "32096023",
+  "title": "Diagnostic Value of Circulating MicroRNAs for Endometriosis: a Meta-analysis.",
+  "year": 2020,
+  "is_diagnostic_accuracy_study": false,
+  "biomarkers": [],
+  "sample_type": null,
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "This meta-analysis, which was designed to investigate the diagnostic value of circulating miRNAs for endometriosis, summarizes miRNA articles that met a set of inclusion criteria.",
+  "quote_verified": true
+}

@@ -1,0 +1,17 @@
+{
+  "pmid": "35769819",
+  "title": "Evaluation of Soluble CD90: Potential for Diagnostic Significance in Endometriosis Patients.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "serum CD90"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 70.4,
+  "specificity": 92.9,
+  "reference_standard": "surgical and histological examination",
+  "evidence_quote": "The obtained sensitivity (70.4%), specificity (92.9%), positive predictive value (90.5%), and negative predictive value (76.5%) rated the test as one with promising diagnostic potential.",
+  "quote_verified": true
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "37509088",
+  "title": "Development and Validation of an Endometriosis Diagnostic Method Based on Serum Biomarkers and Clinical Variables.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "CA125",
+    "BDNF",
+    "six clinical variables"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 46.2,
+  "specificity": 100,
+  "reference_standard": "laparoscopy and histological verification of the excised lesions",
+  "evidence_quote": "In Study 2, the IVD test demonstrated sensitivity and specificity values of 46.2% (25.5-66.8%) and 100% (86.7-100%), respectively.",
+  "quote_verified": true
+}

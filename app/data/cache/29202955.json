@@ -1,0 +1,17 @@
+{
+  "pmid": "29202955",
+  "title": "Serum galectin-9 as a noninvasive biomarker for the detection of endometriosis and pelvic pain or infertility-related gynecologic disorders.",
+  "year": 2017,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Gal-9"
+  ],
+  "sample_type": "blood",
+  "n_cases": 77,
+  "n_controls": 58,
+  "sensitivity": 94,
+  "specificity": 93.75,
+  "reference_standard": null,
+  "evidence_quote": "At a cutoff of 132 pg/mL, ROC analysis revealed an excellent diagnostic value of Gal-9 ELISA in endometriosis (area under the curve = 0.973) with a sensitivity of 94% and specificity of 93.75%",
+  "quote_verified": true
+}

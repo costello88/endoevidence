@@ -1,0 +1,1066 @@
+[
+  {
+    "pmid": "35160066",
+    "title": "Salivary MicroRNA Signature for Diagnosis of Endometriosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "saliva-based miRNA diagnostic signature (109 miRNAs)"
+    ],
+    "sample_type": "saliva",
+    "n_cases": 153,
+    "n_controls": 47,
+    "sensitivity": 96.7,
+    "specificity": 100,
+    "reference_standard": null,
+    "evidence_quote": "The respective sensitivity, specificity, and AUC for the diagnostic miRNA signature were 96.7%, 100%, and 98.3%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "34955008",
+    "title": "MicroRNA let-7: A promising non-invasive biomarker for diagnosing and treating external genital endometriosis.",
+    "year": 2021,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "let-7",
+      "mir-9",
+      "CA-125"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "laparoscopic surgical treatment with clinical and histological examination",
+    "evidence_quote": "MicroRNA let-7 had the best parameters (sensitivity, specificity, and predictive value of positive and negative results) among the biomarkers studied.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37629276",
+    "title": "Use of the Free Endometriosis Risk Advisor App as a Non-Invasive Screening Test for Endometriosis in Patients with Chronic Pelvic Pain and/or Unexplained Infertility.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "EndoRA score"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 93.1,
+    "specificity": 5.9,
+    "reference_standard": null,
+    "evidence_quote": "The results demonstrated that the EndoRA score exhibited a high sensitivity of 93.1% but a low specificity of 5.9% in detecting endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "38320163",
+    "title": "Validation of a Salivary miRNA Signature of Endometriosis - Interim Data.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "109-miRNA saliva signature"
+    ],
+    "sample_type": "saliva",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 96.2,
+    "specificity": 95.1,
+    "reference_standard": null,
+    "evidence_quote": "the 109-miRNA saliva diagnostic signature for endometriosis had a sensitivity of 96.2% (95% confidence interval [CI], 93.7 to 97.3%), specificity of 95.1% (95% CI, 85.2 to 99.1%)",
+    "quote_verified": true
+  },
+  {
+    "pmid": "29202955",
+    "title": "Serum galectin-9 as a noninvasive biomarker for the detection of endometriosis and pelvic pain or infertility-related gynecologic disorders.",
+    "year": 2017,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Gal-9"
+    ],
+    "sample_type": "blood",
+    "n_cases": 77,
+    "n_controls": 58,
+    "sensitivity": 94,
+    "specificity": 93.75,
+    "reference_standard": null,
+    "evidence_quote": "At a cutoff of 132 pg/mL, ROC analysis revealed an excellent diagnostic value of Gal-9 ELISA in endometriosis (area under the curve = 0.973) with a sensitivity of 94% and specificity of 93.75%",
+    "quote_verified": true
+  },
+  {
+    "pmid": "38677096",
+    "title": "Saliva-based microRNA diagnostic signature for the superficial peritoneal endometriosis phenotype.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "saliva-based miRNA signature (89 miRNAs)"
+    ],
+    "sample_type": "saliva",
+    "n_cases": 153,
+    "n_controls": null,
+    "sensitivity": 100,
+    "specificity": 100,
+    "reference_standard": "laparoscopy and/or MRI",
+    "evidence_quote": "After validation, the best model, representing the most accurate signature had a 100 % sensitivity, specificity, and AUC.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "39684780",
+    "title": "Single-Cell RNA Sequencing of PBMCs Identified Junction Plakoglobin (JUP) as Stratification Biomarker for Endometriosis.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "JUP",
+      "CA125"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 19,
+    "specificity": 100,
+    "reference_standard": null,
+    "evidence_quote": "When combined with CA125 (cancer antigen 125) JUP enhanced the specificity of endometriosis diagnosis from 89.13% (CA125 measured alone) to 100%. While sensitivity remains a challenge at 19%",
+    "quote_verified": true
+  },
+  {
+    "pmid": "41517280",
+    "title": "Non-Invasive Diagnosis of Endometriosis by Questionnaires in Patients Using Contraception.",
+    "year": 2025,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "questionnaires",
+      "decision tree"
+    ],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 92.4,
+    "specificity": 91.7,
+    "reference_standard": "histological examination",
+    "evidence_quote": "A decision tree yielded a sensitivity of 0.924, a specificity of 0.917, a positive predictive value (PPV) of 0.924, a negative predictive value (NPV) of 0.917",
+    "quote_verified": true
+  },
+  {
+    "pmid": "24519971",
+    "title": "In vivo study of endometriosis in mice by photoacoustic microscopy.",
+    "year": 2015,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [
+      "photoacoustic microscopy"
+    ],
+    "sample_type": "imaging",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "The statistical study also indicated PAM had high sensitivity and specificity in the diagnosis of EM in this animal study.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "32403909",
+    "title": "Clinical management of endometriosis.",
+    "year": 2020,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "However, the high sensitivity and specificity of MRI and ultrasound has shed light on the path towards non-surgical diagnosis of deep infiltrating endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "38792407",
+    "title": "Gastrointestinal Myoelectrical Activity (GIMA) Biomarker for Noninvasive Diagnosis of Endometriosis.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "GIMA biomarkers",
+      "electroviscerography (EVG)"
+    ],
+    "sample_type": "other",
+    "n_cases": 43,
+    "n_controls": 62,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "surgical/histological confirmation",
+    "evidence_quote": "GIMA biomarker threshold scoring demonstrated 95%/91% sensitivity and PPV, 96%/95% specificity and NPV, and a C-statistic of >99%/98%, respectively, for age subsets.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37926974",
+    "title": "Diagnosis of superficial endometriosis on transvaginal ultrasound by visualization of peritoneum of pouch of Douglas.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "transvaginal ultrasound assessment of pouch of Douglas peritoneum"
+    ],
+    "sample_type": "imaging",
+    "n_cases": 33,
+    "n_controls": 43,
+    "sensitivity": 51.5,
+    "specificity": 94,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "SE was correctly detected on TVS in 17/33 patients, with a sensitivity of 51.5% (95% CI, 33.5-69.2%), specificity of 94.0% (95% CI, 85.4-98.4%)",
+    "quote_verified": true
+  },
+  {
+    "pmid": "20436318",
+    "title": "Invasive and noninvasive methods for the diagnosis of endometriosis.",
+    "year": 2010,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "No serum marker has been found to diagnose endometriosis with adequate sensitivity and specificity.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "36984500",
+    "title": "How to Improve Non-Invasive Diagnosis of Endometriosis with Advanced Statistical Methods.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "painful periods",
+      "CA125",
+      "BMI"
+    ],
+    "sample_type": "blood",
+    "n_cases": 71,
+    "n_controls": 30,
+    "sensitivity": 88,
+    "specificity": 80,
+    "reference_standard": "diagnostic laparoscopy",
+    "evidence_quote": "The strongest impact on endometriosis prediction had information about painful periods, CA125 over 15 u/mL, and the lowest BMI, with a sensitivity of 0.8800 and a specificity of 0.8000, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "40915181",
+    "title": "A machine learning approach towards endometriosis screening using infrared spectra of urine.",
+    "year": 2025,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "ATR-FTIR spectroscopy of urine",
+      "sensitivity-tuned machine learning algorithm"
+    ],
+    "sample_type": "urine",
+    "n_cases": 50,
+    "n_controls": 50,
+    "sensitivity": 93,
+    "specificity": 57,
+    "reference_standard": null,
+    "evidence_quote": "The sensitivity-tuned algorithm achieved 93 % sensitivity and 57 % specificity, while the specificity-tuned version reached 93 % specificity but only 27 % sensitivity.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "40671745",
+    "title": "Prediction of genomic biomarkers for endometriosis using the transcriptomic dataset.",
+    "year": 2025,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "CUX2",
+      "CLMP",
+      "CEP131",
+      "EHD4",
+      "CDH24",
+      "ILRUN",
+      "LINC01709",
+      "HOTAIR",
+      "SLC30A2",
+      "NKG7"
+    ],
+    "sample_type": "endometrial",
+    "n_cases": 16,
+    "n_controls": 22,
+    "sensitivity": 100,
+    "specificity": 75,
+    "reference_standard": null,
+    "evidence_quote": "The metrics obtained from this model are 85.7%, 85.7%, 100%, 75%, 75%, 100% and 85.7% for accuracy, balanced accuracy, sensitivity, specificity, positive predictive value, negative predictive value and F1 score, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37016132",
+    "title": "Self-report symptom-based endometriosis prediction using machine learning.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "self-report symptom questionnaire machine learning model"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 93,
+    "specificity": 95,
+    "reference_standard": null,
+    "evidence_quote": "The best performing model had AUC of 0.94, sensitivity of 0.93, and specificity of 0.95.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "34972745",
+    "title": "Endometriosis: A Retrospective Analysis on Diagnostic Data in a Cohort of 4,401 Patients.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "MRI"
+    ],
+    "sample_type": "imaging",
+    "n_cases": 4401,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "laparoscopy with histological findings",
+    "evidence_quote": "MRI is the most sensitive and specific diagnostic system for ovarian lesions, but poor in sensitivity and specificity for deep endometriosis lesions",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37509088",
+    "title": "Development and Validation of an Endometriosis Diagnostic Method Based on Serum Biomarkers and Clinical Variables.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "CA125",
+      "BDNF",
+      "six clinical variables"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 46.2,
+    "specificity": 100,
+    "reference_standard": "laparoscopy and histological verification of the excised lesions",
+    "evidence_quote": "In Study 2, the IVD test demonstrated sensitivity and specificity values of 46.2% (25.5-66.8%) and 100% (86.7-100%), respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37187159",
+    "title": "TGFBI as a candidate biomarker for non-invasive diagnosis of early-stage endometriosis.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "TGFBI"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 61,
+    "specificity": 83,
+    "reference_standard": "laparoscopic findings (histological confirmation lacking for some validation patients)",
+    "evidence_quote": "TGFBI exhibited good diagnostic potential for early-stage endometriosis (revised American Society for Reproductive Medicine stage I-II), with an AUC value of 0.74, sensitivity of 61% and specificity of 83%",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37445265",
+    "title": "Predictive Model for the Non-Invasive Diagnosis of Endometriosis Based on Clinical Parameters.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "decision tree based on clinical parameters and questionnaires"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 90.4,
+    "specificity": 75,
+    "reference_standard": "histological examination after operation",
+    "evidence_quote": "A decision tree was developed, resulting in 0.904 sensitivity, 0.750 specificity, 0.874 positive predictive values (PPV), 0.802 negative predictive values (NPV), 28.235 odds ratio (OR), and 4.423 relative risks (RR).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "41308317",
+    "title": "Detection of peritoneal, ovarian, and bowel endometriosis using FTIR spectroscopy and machine learning.",
+    "year": 2026,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "FTIR spectroscopy",
+      "XGBoost",
+      "Boruta-selected spectral intervals"
+    ],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "Feature selection with Boruta significantly improved performance, increasing accuracies to 0.93, 0.88, and 0.90, respectively, and enhancing sensitivity, specificity, precision, F1 score, MCC, and ROC AUC across all datasets.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "41226430",
+    "title": "Serum Galectin-1 as a Diagnostic Biomarker in Endometriosis: A Prospective Longitudinal Study.",
+    "year": 2025,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Galectin-1"
+    ],
+    "sample_type": "blood",
+    "n_cases": 80,
+    "n_controls": 15,
+    "sensitivity": 91.3,
+    "specificity": 46.7,
+    "reference_standard": null,
+    "evidence_quote": "ROC analysis yielded a modest diagnostic performance (AUC 0.692; p = 0.011) with high sensitivity (91.3%) and excellent negative predictive value (96.8%) but low specificity (46.7%) at a study-derived threshold (>14.06 ng/mL).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "39199287",
+    "title": "Diagnostic Value of Menstrual Blood Lipidomics in Endometriosis: A Pilot Study.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "PE P-16:0/18:1",
+      "CL 16:0_18:0_22:5_22:6"
+    ],
+    "sample_type": "other",
+    "n_cases": 23,
+    "n_controls": 16,
+    "sensitivity": 81,
+    "specificity": 85,
+    "reference_standard": null,
+    "evidence_quote": "Plasmenylphosphatidylethanolamine PE P-16:0/18:1 and cardiolipin CL 16:0_18:0_22:5_22:6 serve as marker lipids in the diagnostic model, exhibiting a sensitivity of 81% and specificity of 85%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "36660246",
+    "title": "Identification and Analysis of Potential Immune-Related Biomarkers in Endometriosis.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "C3",
+      "VCAM1"
+    ],
+    "sample_type": "endometrial",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "Finally, C3 and VCAM1 were highly expressed in endometriosis tissue samples compared with controls and may be potential biomarkers of endometriosis, which are helpful for the early diagnosis of endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "42762506",
+    "title": "Estrogens hypersensitivity syndrome in endometriosis.",
+    "year": 2026,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Hsp90α"
+    ],
+    "sample_type": "blood",
+    "n_cases": 30,
+    "n_controls": 30,
+    "sensitivity": 93,
+    "specificity": 97,
+    "reference_standard": "laparoscopically confirmed diagnosis",
+    "evidence_quote": "ROC analysis indicated that the absolute increase in Hsp90α level of more than 8.6 ng/ml in patients with endometriosis has a sensitivity of 0.93 and a specificity of 0.97",
+    "quote_verified": true
+  },
+  {
+    "pmid": "31875014",
+    "title": "Raman spectroscopy as a non-invasive diagnostic technique for endometriosis.",
+    "year": 2019,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Raman spectroscopy",
+      "PCA",
+      "kNN-weighted"
+    ],
+    "sample_type": "blood",
+    "n_cases": 49,
+    "n_controls": 45,
+    "sensitivity": 80.5,
+    "specificity": 89.7,
+    "reference_standard": null,
+    "evidence_quote": "kNN-weighted gave the best classification model with sensitivity and specificity values of 80.5% and 89.7%, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "41475653",
+    "title": "Ultrasound as a noninvasive diagnostic tool to detect deep endometriosis using the International Deep Endometriosis Analysis terminology.",
+    "year": 2026,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "transvaginal ultrasound (TVS) using IDEA terminology"
+    ],
+    "sample_type": "imaging",
+    "n_cases": 923,
+    "n_controls": null,
+    "sensitivity": 95,
+    "specificity": 80,
+    "reference_standard": "direct visualization of endometriosis at laparoscopy",
+    "evidence_quote": "AUC 0.88 (95% confidence interval [CI] 0.85-0.90), sensitivity 95% (95% CI 94%-97%), specificity 80% (95% CI 75%-85%), PPV 95% (95% CI 93%-96%), NPV 82% (95% CI 77%-87%).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37409787",
+    "title": "Serum HSF1 is upregulated in endometriosis patients and serves as a potential diagnostic biomarker.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "HSF1"
+    ],
+    "sample_type": "blood",
+    "n_cases": 92,
+    "n_controls": 52,
+    "sensitivity": 91.3,
+    "specificity": 63.46,
+    "reference_standard": null,
+    "evidence_quote": "Receiver operating characteristic curve analysis demonstrated good diagnostic function for serum HSF1 (AUC: 0.857, sensitivity: 91.30%, specificity: 63.46%).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "36094360",
+    "title": "MLL1:EZH2 Ratio in Uterine Secretions and Endometrial Receptivity in Patients with Endometriosis.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "MLL1:EZH2 ratio"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 100,
+    "specificity": 96.55,
+    "reference_standard": null,
+    "evidence_quote": "In the validation group, the sensitivity and specificity of the MLL1:EZH2 ratio in the uterine secretions of the midsecretory phase, in diagnosing patients EM who have impaired endometrial receptivity, were 100% and 96.55%, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "36415495",
+    "title": "Brain Derived Neurotrophic Factor as a Non-invasive Biomarker for Detection of Endometriosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "BDNF"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 66.7,
+    "specificity": 64.3,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "Using a cut-off value of 27.06 pg/ml, the sensitivity and specificity were reported to be 66.7% and 64.3%, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37236244",
+    "title": "Evaluation of new biomarkers in stage III and IV endometriosis.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Ca-125",
+      "ANXA5"
+    ],
+    "sample_type": "blood",
+    "n_cases": 30,
+    "n_controls": 49,
+    "sensitivity": 73,
+    "specificity": 100,
+    "reference_standard": null,
+    "evidence_quote": "when Ca-125 and ANXA5 were evaluated together, it was concluded that the diagnosis of endometriosis could be made with 73% sensitivity and 100% specificity.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "35453583",
+    "title": "Urinary Biomarkers for Detection of Clinical Endometriosis or Adenomyosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "urinary VDBP creatinine ratio",
+      "urinary A1AT creatinine ratio"
+    ],
+    "sample_type": "urine",
+    "n_cases": 33,
+    "n_controls": 19,
+    "sensitivity": 81.8,
+    "specificity": 76.5,
+    "reference_standard": "Clinical diagnosis of endometriosis/adenomyosis (ultrasound, symptoms, physical examination, serum CA125)",
+    "evidence_quote": "Double urine markers used in combination with VDBP and A1AT creatinine ratio also provided good diagnostic performance (AUC 0.809, p = 0.001, sensitivity 81.8%, specificity 76.5%, accuracy 80%).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "24283984",
+    "title": "Evaluation of elevated urinary enolase I levels in patients with endometriosis.",
+    "year": 2014,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "urinary enolase I",
+      "NNE-Cr",
+      "serum CA-125"
+    ],
+    "sample_type": "urine",
+    "n_cases": 39,
+    "n_controls": 20,
+    "sensitivity": 76.9,
+    "specificity": 85,
+    "reference_standard": "histologically confirmed endometriosis",
+    "evidence_quote": "the area under the curve was 0.821 (95% confidence interval 0.713-0.928) with sensitivity and specificity of 76.9% and 85.0%, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "42574934",
+    "title": "Salivary microRNA testing for endometriosis: clinical evaluation in an endometriosis center.",
+    "year": 2026,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Endotest©"
+    ],
+    "sample_type": "saliva",
+    "n_cases": 120,
+    "n_controls": null,
+    "sensitivity": 78,
+    "specificity": 33,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "Compared to laparoscopy, preoperative Endotest© showed an accuracy of 73%, with sensitivity of 78% and specificity of 33% in this highly preselected patient cohort.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "38810314",
+    "title": "Metabolic profile of follicular fluid in patients with ovarian endometriosis undergoing IVF: a pilot study.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "8-hydroxy-2-deoxyguanosine",
+      "biotin",
+      "n-acetyl-L-methionine",
+      "n-methylnicotinamide"
+    ],
+    "sample_type": "other",
+    "n_cases": 19,
+    "n_controls": 23,
+    "sensitivity": 94.7,
+    "specificity": 95.7,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "Receiver operating characteristic analysis confirmed the value of these parameters in diagnosing endometriosis, with sensitivity of 94.7% and specificity of 95.7%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "20003789",
+    "title": "[Establishment of endometriosis diagnostic model using plasma protein profiling].",
+    "year": 2009,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "three protein peaks with molecular weight of 3,956,000, 11,710,000 and 6,986,000"
+    ],
+    "sample_type": "blood",
+    "n_cases": 36,
+    "n_controls": 35,
+    "sensitivity": 92,
+    "specificity": 83,
+    "reference_standard": null,
+    "evidence_quote": "The diagnostic model composed of three protein peaks with the molecular weight of 3,956,000, 11,710,000 and 6,986,000 showed a sensitivity of 92% and specificity of 83%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "35752827",
+    "title": "Exosomal tRF-Leu-AAG-001 derived from mast cell as a potential non-invasive diagnostic biomarker for endometriosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "tRF-Leu-AAG-001"
+    ],
+    "sample_type": "other",
+    "n_cases": 26,
+    "n_controls": 25,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "It was found exosomal tRF-Leu-AAG-001 had high specificity and sensitivity for predicting the occurrence of ectopic disease.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "38592313",
+    "title": "Determination of Serum Arginase-1 Concentrations and Serum Arginase Activity for the Non-Invasive Diagnosis of Endometriosis.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Arg-1",
+      "arginase activity"
+    ],
+    "sample_type": "blood",
+    "n_cases": 105,
+    "n_controls": 75,
+    "sensitivity": 90,
+    "specificity": 81,
+    "reference_standard": null,
+    "evidence_quote": "The threshold for differentiation between endometriosis patients and healthy non-operated controls was 42.3 ng/mL, with a sensitivity of 90% and specificity of 81%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "32420898",
+    "title": "[Autoimmune markers for non-invasive diagnosis of endometriosis in women].",
+    "year": 2020,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "IgG antibodies to tropomyosin 3",
+      "α-enolase",
+      "estradiol"
+    ],
+    "sample_type": "blood",
+    "n_cases": 39,
+    "n_controls": 26,
+    "sensitivity": 83.3,
+    "specificity": 83.3,
+    "reference_standard": null,
+    "evidence_quote": "the AUC reached 0.875 [0.772-0.978] (p<0.0001), the sensitivity and specificity were 83.3% each.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "35022502",
+    "title": "Machine learning algorithms as new screening approach for patients with endometriosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "machine learning algorithms based on 16 clinical and patient-based symptom features"
+    ],
+    "sample_type": "other",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "We investigated the use of machine learning algorithms (MLA) in the diagnosis and screening of endometriosis based on 16 key clinical and patient-based symptom features.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "42117195",
+    "title": "Interleukin-6 and hormonal biomarker profiles in Moroccan women with endometriosis.",
+    "year": 2026,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "IL-6"
+    ],
+    "sample_type": "blood",
+    "n_cases": 112,
+    "n_controls": 112,
+    "sensitivity": 91.1,
+    "specificity": 80.4,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "IL-6 demonstrated the highest diagnostic performance, with an area under the curve of 0.952, a sensitivity of 91.1%, and a specificity of 80.4%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "30608536",
+    "title": "Plasma miRNAs Display Limited Potential as Diagnostic Tools for Endometriosis.",
+    "year": 2019,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "miR-155",
+      "miR574-3p",
+      "miR139-3p"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 83,
+    "specificity": 51,
+    "reference_standard": "surgically defined endometriosis (laparoscopy)",
+    "evidence_quote": "Combined, these three miRNAs demonstrated a sensitivity and specificity of 83% and 51%, respectively.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "33064040",
+    "title": "Non-invasive diagnosis of endometriosis and moderate-severe endometriosis with serum CA125, endocan, YKL-40, and copeptin quadruple panel.",
+    "year": 2021,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "CA125",
+      "endocan",
+      "YKL-40",
+      "copeptin"
+    ],
+    "sample_type": "blood",
+    "n_cases": 70,
+    "n_controls": 70,
+    "sensitivity": 96.5,
+    "specificity": 84.6,
+    "reference_standard": null,
+    "evidence_quote": "The quadruple panel score had an AUC of 0.954, a sensitivity of 96.5% and specificity of 84.6% for prediction of moderate - severe endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "23495814",
+    "title": "Biomarkers of endometriosis.",
+    "year": 2008,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "This review includes studies about different biomarkers for endometriosis and their potential for the non-surgical diagnosis of this disease.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "35341703",
+    "title": "Extracellular vesicle-derived long non-coding RNA as circulating biomarkers for endometriosis.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "RP3-399L15.2",
+      "CH507-513H4.6"
+    ],
+    "sample_type": "blood",
+    "n_cases": 85,
+    "n_controls": 86,
+    "sensitivity": 80,
+    "specificity": 85.45,
+    "reference_standard": null,
+    "evidence_quote": "the results revealed a sensitivity of 80.00% and specificity of 85.45% at the cut-off point, and an area under the ROC curve of 0.9045.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "30969738",
+    "title": "Prolactin concentration in various stages of endometriosis in infertile women.",
+    "year": 2019,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "Prolactin"
+    ],
+    "sample_type": "blood",
+    "n_cases": 114,
+    "n_controls": 101,
+    "sensitivity": 64,
+    "specificity": 63,
+    "reference_standard": null,
+    "evidence_quote": "Prolactin values with a cut off set at 17.5 ng/mL had a sensitivity of 0.64 and specificity of 0.63 in segregating subjects with and without endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "32961428",
+    "title": "SonoPODography: A new diagnostic technique for visualizing superficial endometriosis.",
+    "year": 2020,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "saline-infusion sonoPODography"
+    ],
+    "sample_type": "imaging",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 64.9,
+    "specificity": 100,
+    "reference_standard": "direct visualization at laparoscopy and histological assessment of excised endometriosis",
+    "evidence_quote": "The overall diagnostic performance of sonoPODography was: accuracy 69.1 %, sensitivity 64.9 %, specificity 100.0 %, positive predictive value 100.0 %, negative predictive value 27.8 %.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "25766661",
+    "title": "Interobserver agreement and accuracy of non-invasive diagnosis of endometriosis by transvaginal sonography.",
+    "year": 2015,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "transvaginal sonography (TVS)"
+    ],
+    "sample_type": "imaging",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "CONCLUSIONS: TVS is a highly accurate and reproducible method for non-invasive diagnosis of DIE by well-trained professionals.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "37857147",
+    "title": "New class of RNA biomarker for endometriosis diagnosis: The potential of salivary piRNA expression.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "piR-004153",
+      "piR-001918",
+      "piR-020401"
+    ],
+    "sample_type": "saliva",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "Saliva samples from 200 patients were analyzed in order to evaluate human piRNA expression using the piRNA bank.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "35769819",
+    "title": "Evaluation of Soluble CD90: Potential for Diagnostic Significance in Endometriosis Patients.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "serum CD90"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 70.4,
+    "specificity": 92.9,
+    "reference_standard": "surgical and histological examination",
+    "evidence_quote": "The obtained sensitivity (70.4%), specificity (92.9%), positive predictive value (90.5%), and negative predictive value (76.5%) rated the test as one with promising diagnostic potential.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "32046464",
+    "title": "Identification of Serum Biomarkers for Diagnosis of Endometriosis Using Multiplex Immunoassays.",
+    "year": 2020,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "APRIL/TNFSF13",
+      "BRAK/CXCL14",
+      "CA-125"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 71.2,
+    "specificity": 80.8,
+    "reference_standard": null,
+    "evidence_quote": "Combination of APRIL/TNFSF13 and BRAK/CXCL14 with serum CA-125 levels yielded significantly higher sensitivity (71.2%) for detecting endometriosis without compromising specificity (80.8%)",
+    "quote_verified": true
+  },
+  {
+    "pmid": "36411203",
+    "title": "Endometriosis-associated infertility diagnosis based on saliva microRNA signatures.",
+    "year": 2023,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [
+      "34 miRNA saliva signature"
+    ],
+    "sample_type": "saliva",
+    "n_cases": 153,
+    "n_controls": null,
+    "sensitivity": 100,
+    "specificity": 100,
+    "reference_standard": "laparoscopy, magnetic resonance imaging, or both",
+    "evidence_quote": "After validation, the most accurate signature model had a sensitivity, specificity and area under the curve of 100%.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "33398851",
+    "title": "A Panel of Plasma miRNAs 199b-3p, 224-5p and Let-7d-3p as Non-Invasive Diagnostic Biomarkers for Endometriosis.",
+    "year": 2021,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "miRNAs 199b-3p",
+      "224-5p",
+      "let-7d-3p"
+    ],
+    "sample_type": "blood",
+    "n_cases": 25,
+    "n_controls": 25,
+    "sensitivity": 96,
+    "specificity": 100,
+    "reference_standard": "laparoscopy",
+    "evidence_quote": "In combination, they showed the highest accuracy with the AUC 0.992 (sensitivity = 96% and specificity = 100%).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "39116481",
+    "title": "Gene expression of aromatase, SF-1, and HSD17B2 in menstrual blood as noninvasive diagnostic biomarkers for endometriosis.",
+    "year": 2024,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "aromatase"
+    ],
+    "sample_type": "other",
+    "n_cases": 20,
+    "n_controls": 20,
+    "sensitivity": 95,
+    "specificity": 90,
+    "reference_standard": "pathological diagnosis and pelvic ultrasound examination",
+    "evidence_quote": "The optimal cutoff value was determined to be >1.63 (sensitivity = 95 % and specificity = 90 %) for aromatase, >1.71 (sensitivity = 90 % and specificity = 80 %) for SF-1",
+    "quote_verified": true
+  },
+  {
+    "pmid": "34544404",
+    "title": "Can TSH level and premenstrual spotting constitute a non-invasive marker for the diagnosis of endometriosis?",
+    "year": 2021,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "TSH level > 2.5 µlU/ml",
+      "premenstrual spotting"
+    ],
+    "sample_type": "blood",
+    "n_cases": 107,
+    "n_controls": 60,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "surgically confirmed endometriosis",
+    "evidence_quote": "107 women with surgically confirmed endometriosis were compared to 60 without endometriosis (controls). To evaluate the diagnostic accuracy, we considered sensitivity, specificity and predictive values.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "34790699",
+    "title": "Identification and Analysis of Potential Autophagy-Related Biomarkers in Endometriosis by WGCNA.",
+    "year": 2021,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "EZH2",
+      "RND3"
+    ],
+    "sample_type": "endometrial",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "they also showed higher specificity and sensitivity by the receiver operating characteristic analysis and Spearman correlation analysis for the diagnosis of endometriosis.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "31411334",
+    "title": "Plasma miRNAs as biomarkers for endometriosis.",
+    "year": 2019,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "hsa-miR-125b-5p",
+      "hsa-miR-28-5p",
+      "hsa-miR-29a-3p"
+    ],
+    "sample_type": "blood",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": 78,
+    "specificity": 37,
+    "reference_standard": null,
+    "evidence_quote": "Only the model for minimal-mild endometriosis (Model 2: hsa-miR-125b-5p, hsa-miR-28-5p and hsa-miR-29a-3p) had diagnostic power above chance performance in the independent validation (AUC = 60%) with an acceptable sensitivity (78%) but poor specificity (37%).",
+    "quote_verified": true
+  },
+  {
+    "pmid": "34919760",
+    "title": "Accuracy of sonography for non-invasive detection of ovarian and deep endometriosis using #Enzian classification: prospective multicenter diagnostic accuracy study.",
+    "year": 2022,
+    "is_diagnostic_accuracy_study": true,
+    "biomarkers": [
+      "transvaginal sonography",
+      "transabdominal sonography"
+    ],
+    "sample_type": "imaging",
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": "surgical assessment (radical surgery) using the #Enzian classification",
+    "evidence_quote": "The localization and severity of endometriotic lesions/adhesions, as described and classified according to the #Enzian classification, can be diagnosed accurately and non-invasively using TVS/TAS.",
+    "quote_verified": true
+  },
+  {
+    "pmid": "29377994",
+    "title": "Basic mechanisms of vascularization in endometriosis and their clinical implications.",
+    "year": 2018,
+    "is_diagnostic_accuracy_study": false,
+    "biomarkers": [],
+    "sample_type": null,
+    "n_cases": null,
+    "n_controls": null,
+    "sensitivity": null,
+    "specificity": null,
+    "reference_standard": null,
+    "evidence_quote": "In this review, we provide an overview of the basic mechanisms of vascularization in endometriosis and give special emphasis on their future clinical implications in the diagnosis and therapy of the disease.",
+    "quote_verified": true
+  }
+]

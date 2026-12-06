@@ -1,0 +1,17 @@
+{
+  "pmid": "36094360",
+  "title": "MLL1:EZH2 Ratio in Uterine Secretions and Endometrial Receptivity in Patients with Endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "MLL1:EZH2 ratio"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 100,
+  "specificity": 96.55,
+  "reference_standard": null,
+  "evidence_quote": "In the validation group, the sensitivity and specificity of the MLL1:EZH2 ratio in the uterine secretions of the midsecretory phase, in diagnosing patients EM who have impaired endometrial receptivity, were 100% and 96.55%, respectively.",
+  "quote_verified": true
+}

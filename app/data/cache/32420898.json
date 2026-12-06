@@ -1,0 +1,19 @@
+{
+  "pmid": "32420898",
+  "title": "[Autoimmune markers for non-invasive diagnosis of endometriosis in women].",
+  "year": 2020,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "IgG antibodies to tropomyosin 3",
+    "α-enolase",
+    "estradiol"
+  ],
+  "sample_type": "blood",
+  "n_cases": 39,
+  "n_controls": 26,
+  "sensitivity": 83.3,
+  "specificity": 83.3,
+  "reference_standard": null,
+  "evidence_quote": "the AUC reached 0.875 [0.772-0.978] (p<0.0001), the sensitivity and specificity were 83.3% each.",
+  "quote_verified": true
+}

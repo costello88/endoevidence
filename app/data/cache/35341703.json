@@ -1,0 +1,18 @@
+{
+  "pmid": "35341703",
+  "title": "Extracellular vesicle-derived long non-coding RNA as circulating biomarkers for endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "RP3-399L15.2",
+    "CH507-513H4.6"
+  ],
+  "sample_type": "blood",
+  "n_cases": 85,
+  "n_controls": 86,
+  "sensitivity": 80,
+  "specificity": 85.45,
+  "reference_standard": null,
+  "evidence_quote": "the results revealed a sensitivity of 80.00% and specificity of 85.45% at the cut-off point, and an area under the ROC curve of 0.9045.",
+  "quote_verified": true
+}

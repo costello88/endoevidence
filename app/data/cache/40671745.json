@@ -1,0 +1,26 @@
+{
+  "pmid": "40671745",
+  "title": "Prediction of genomic biomarkers for endometriosis using the transcriptomic dataset.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "CUX2",
+    "CLMP",
+    "CEP131",
+    "EHD4",
+    "CDH24",
+    "ILRUN",
+    "LINC01709",
+    "HOTAIR",
+    "SLC30A2",
+    "NKG7"
+  ],
+  "sample_type": "endometrial",
+  "n_cases": 16,
+  "n_controls": 22,
+  "sensitivity": 100,
+  "specificity": 75,
+  "reference_standard": null,
+  "evidence_quote": "The metrics obtained from this model are 85.7%, 85.7%, 100%, 75%, 75%, 100% and 85.7% for accuracy, balanced accuracy, sensitivity, specificity, positive predictive value, negative predictive value and F1 score, respectively.",
+  "quote_verified": true
+}

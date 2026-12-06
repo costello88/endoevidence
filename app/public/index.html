@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EndoEvidence: non-invasive endometriosis diagnostics evidence map</title>
+<style>
+  :root { --ink:#1c2330; --muted:#5b6575; --line:#d9dee6; --bg:#f6f7f9; --card:#fff; --accent:#0b5cad; --warn-bg:#fff4d6; --warn-ink:#5c4300; --bad:#a32020; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.45 system-ui, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  header, main { max-width:1280px; margin:0 auto; padding:16px 20px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  .sub { color:var(--muted); margin:0; }
+  .banner { background:var(--warn-bg); color:var(--warn-ink); border:1px solid #e6c766; border-radius:6px; padding:10px 14px; margin-top:14px; }
+  .controls { display:flex; flex-wrap:wrap; gap:12px; align-items:end; margin:4px 0 12px; }
+  label { display:flex; flex-direction:column; font-size:.82rem; color:var(--muted); gap:3px; }
+  label.check { flex-direction:row; align-items:center; gap:6px; color:var(--ink); font-size:.9rem; padding-bottom:7px; }
+  input[type=search], input[type=text], select { font:inherit; padding:6px 8px; border:1px solid #9aa4b2; border-radius:5px; background:#fff; min-width:190px; }
+  #count { margin-left:auto; color:var(--muted); padding-bottom:7px; }
+  .wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:6px; }
+  table { border-collapse:collapse; width:100%; min-width:980px; }
+  th, td { padding:8px 10px; text-align:left; vertical-align:top; border-bottom:1px solid var(--line); }
+  th { background:#eef1f5; font-size:.82rem; white-space:nowrap; position:sticky; top:0; }
+  th button { font:inherit; font-weight:600; color:inherit; background:none; border:0; padding:0; cursor:pointer; }
+  th button:hover, a:hover { text-decoration:underline; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  a { color:var(--accent); text-decoration:none; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  .meta { color:var(--muted); font-size:.82rem; }
+  .tag { display:inline-block; font-size:.78rem; border:1px solid var(--line); border-radius:10px; padding:0 7px; margin:0 3px 3px 0; background:#f3f5f8; }
+  .flag { color:var(--bad); font-weight:600; font-size:.8rem; }
+  blockquote { margin:6px 0 0; padding-left:10px; border-left:3px solid var(--line); color:#39424f; font-size:.86rem; }
+  .null { color:#737d8c; }
+  .empty { padding:24px; text-align:center; color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>EndoEvidence</h1>
+  <p class="sub">A living evidence map of non-invasive endometriosis diagnostics, extracted from public PubMed abstracts.</p>
+  <div class="banner" role="note">
+    <strong>Research use only. Not for diagnosis or clinical decisions.</strong>
+    Every field was extracted from the abstract by an AI model (Claude) and can be wrong or incomplete.
+    Check each value against the source paper before using it. "Quote verified" only means the quoted text occurs in the abstract, not that the extracted numbers are correct.
+  </div>
+</header>
+<main>
+  <div class="controls">
+    <label>Search title, biomarker, quote <input type="search" id="q" placeholder="e.g. miRNA, CA-125"></label>
+    <label>Sample type <select id="sample"><option value="">All</option></select></label>
+    <label>Biomarker contains <input type="text" id="marker" placeholder="e.g. CA-125"></label>
+    <label class="check"><input type="checkbox" id="accOnly" checked> Diagnostic accuracy studies only</label>
+    <span id="count" aria-live="polite"></span>
+  </div>
+  <div class="wrap">
+    <table>
+      <thead><tr>
+        <th scope="col"><button data-sort="year">Study</button></th>
+        <th scope="col">Biomarkers / test</th>
+        <th scope="col">Sample</th>
+        <th scope="col" class="num"><button data-sort="n">Cases / controls</button></th>
+        <th scope="col" class="num"><button data-sort="sensitivity">Sensitivity %</button></th>
+        <th scope="col" class="num"><button data-sort="specificity">Specificity %</button></th>
+        <th scope="col">Reference standard</th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No records match these filters.</div>
+  </div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
+const dash = r => r.is_diagnostic_accuracy_study
+  ? el('span', { className: 'null', textContent: 'not reported', title: 'Not stated in the abstract' })
+  : el('span', { className: 'null', textContent: 'n/a', title: 'Not a diagnostic accuracy study for endometriosis, so test fields are hidden' });
+// Rows that are not endometriosis diagnostic accuracy studies never show (or sort/filter by) test fields:
+// the model sometimes fills them from an unrelated test in the abstract.
+const view = r => r.is_diagnostic_accuracy_study ? r : { ...r, biomarkers: [], sample_type: null, sensitivity: null, specificity: null };
+let records = [], sort = { key: 'sensitivity', dir: -1 };
+const sortVal = (r, k) => k === 'n' ? (r.n_cases == null && r.n_controls == null ? null : (r.n_cases ?? 0) + (r.n_controls ?? 0)) : r[k];
+
+function render() {
+  const q = $('q').value.trim().toLowerCase(), marker = $('marker').value.trim().toLowerCase(), sample = $('sample').value;
+  const shown = records.filter(r =>
+    (!$('accOnly').checked || r.is_diagnostic_accuracy_study) &&
+    (!sample || (r.sample_type ?? 'not stated') === sample) &&
+    (!marker || r.biomarkers.some(b => b.toLowerCase().includes(marker))) &&
+    (!q || [r.title, r.pmid, r.evidence_quote, r.reference_standard ?? '', ...r.biomarkers].join(' ').toLowerCase().includes(q))
+  ).sort((a, b) => { // records without a value always go last
+    const x = sortVal(a, sort.key), y = sortVal(b, sort.key);
+    return x == null ? (y == null ? 0 : 1) : y == null ? -1 : (x - y) * sort.dir;
+  });
+  $('rows').replaceChildren(...shown.map(r => el('tr', {},
+    el('td', {},
+      el('a', { href: `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`, target: '_blank', rel: 'noopener', textContent: r.title || `PMID ${r.pmid}` }),
+      el('div', { className: 'meta', textContent: `PMID ${r.pmid} · ${r.year ?? 'year n/a'}${r.is_diagnostic_accuracy_study ? '' : ' · not a diagnostic accuracy study'}` }),
+      r.evidence_quote ? el('blockquote', { textContent: `“${r.evidence_quote}”` }) : '',
+      r.extraction_error ? el('div', { className: 'flag', textContent: `Extraction failed: ${r.extraction_error}` })
+        : r.quote_verified ? '' : el('div', { className: 'flag', textContent: 'Quote not found verbatim in abstract. Treat this row with extra caution.' })),
+    el('td', {}, ...(r.biomarkers.length ? r.biomarkers.map(b => el('span', { className: 'tag', textContent: b })) : [dash(r)])),
+    el('td', {}, r.sample_type ?? dash(r)),
+    el('td', { className: 'num' }, r.n_cases == null && r.n_controls == null ? dash(r) : `${r.n_cases ?? '?'} / ${r.n_controls ?? '?'}`),
+    el('td', { className: 'num' }, r.sensitivity ?? dash(r)),
+    el('td', { className: 'num' }, r.specificity ?? dash(r)),
+    el('td', {}, r.reference_standard ?? dash(r)))));
+  $('empty').hidden = shown.length > 0;
+  $('count').textContent = `${shown.length} of ${records.length} abstracts`;
+  document.querySelectorAll('th').forEach(th => {
+    const b = th.querySelector('button');
+    th.ariaSort = b && b.dataset.sort === sort.key ? (sort.dir === 1 ? 'ascending' : 'descending') : null;
+    if (b) b.textContent = b.textContent.replace(/ [▲▼]$/, '') + (b.dataset.sort === sort.key ? (sort.dir === 1 ? ' ▲' : ' ▼') : '');
+  });
+}
+
+document.querySelectorAll('th button').forEach(b => b.addEventListener('click', () => {
+  sort = { key: b.dataset.sort, dir: sort.key === b.dataset.sort ? -sort.dir : -1 };
+  render();
+}));
+['q', 'marker', 'sample', 'accOnly'].forEach(id => $(id).addEventListener('input', render));
+
+fetch('/api/records').then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then(data => {
+  records = data.map(view);
+  for (const s of [...new Set(records.map(r => r.sample_type ?? 'not stated'))].sort()) $('sample').append(el('option', { value: s, textContent: s }));
+  render();
+}).catch(err => { $('empty').hidden = false; $('empty').textContent = `Could not load records: ${err.message}`; });
+</script>
+</body>
+</html>

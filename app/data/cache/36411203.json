@@ -1,0 +1,17 @@
+{
+  "pmid": "36411203",
+  "title": "Endometriosis-associated infertility diagnosis based on saliva microRNA signatures.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": false,
+  "biomarkers": [
+    "34 miRNA saliva signature"
+  ],
+  "sample_type": "saliva",
+  "n_cases": 153,
+  "n_controls": null,
+  "sensitivity": 100,
+  "specificity": 100,
+  "reference_standard": "laparoscopy, magnetic resonance imaging, or both",
+  "evidence_quote": "After validation, the most accurate signature model had a sensitivity, specificity and area under the curve of 100%.",
+  "quote_verified": true
+}

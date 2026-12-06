@@ -1,0 +1,18 @@
+{
+  "pmid": "35453583",
+  "title": "Urinary Biomarkers for Detection of Clinical Endometriosis or Adenomyosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "urinary VDBP creatinine ratio",
+    "urinary A1AT creatinine ratio"
+  ],
+  "sample_type": "urine",
+  "n_cases": 33,
+  "n_controls": 19,
+  "sensitivity": 81.8,
+  "specificity": 76.5,
+  "reference_standard": "Clinical diagnosis of endometriosis/adenomyosis (ultrasound, symptoms, physical examination, serum CA125)",
+  "evidence_quote": "Double urine markers used in combination with VDBP and A1AT creatinine ratio also provided good diagnostic performance (AUC 0.809, p = 0.001, sensitivity 81.8%, specificity 76.5%, accuracy 80%).",
+  "quote_verified": true
+}

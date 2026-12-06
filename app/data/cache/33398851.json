@@ -1,0 +1,19 @@
+{
+  "pmid": "33398851",
+  "title": "A Panel of Plasma miRNAs 199b-3p, 224-5p and Let-7d-3p as Non-Invasive Diagnostic Biomarkers for Endometriosis.",
+  "year": 2021,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "miRNAs 199b-3p",
+    "224-5p",
+    "let-7d-3p"
+  ],
+  "sample_type": "blood",
+  "n_cases": 25,
+  "n_controls": 25,
+  "sensitivity": 96,
+  "specificity": 100,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "In combination, they showed the highest accuracy with the AUC 0.992 (sensitivity = 96% and specificity = 100%).",
+  "quote_verified": true
+}

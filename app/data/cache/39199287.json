@@ -1,0 +1,18 @@
+{
+  "pmid": "39199287",
+  "title": "Diagnostic Value of Menstrual Blood Lipidomics in Endometriosis: A Pilot Study.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "PE P-16:0/18:1",
+    "CL 16:0_18:0_22:5_22:6"
+  ],
+  "sample_type": "other",
+  "n_cases": 23,
+  "n_controls": 16,
+  "sensitivity": 81,
+  "specificity": 85,
+  "reference_standard": null,
+  "evidence_quote": "Plasmenylphosphatidylethanolamine PE P-16:0/18:1 and cardiolipin CL 16:0_18:0_22:5_22:6 serve as marker lipids in the diagnostic model, exhibiting a sensitivity of 81% and specificity of 85%.",
+  "quote_verified": true
+}

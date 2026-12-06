@@ -1,0 +1,18 @@
+{
+  "pmid": "35366691",
+  "title": "miR-424-5p combined with miR-17-5p has high diagnostic efficacy for endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "miR-424-5p",
+    "miR-17-5p"
+  ],
+  "sample_type": "blood",
+  "n_cases": 80,
+  "n_controls": 80,
+  "sensitivity": 93.8,
+  "specificity": 88.7,
+  "reference_standard": "laparoscopy or laparotomy confirmed by pathological examination",
+  "evidence_quote": "the AUC of miR-424-5p combined with miR-17-5p was 0.938 and cutoff value was 2.205 (93.8% sensitivity and 88.7% specificity)",
+  "quote_verified": true
+}

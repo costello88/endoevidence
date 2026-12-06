@@ -1,0 +1,20 @@
+{
+  "pmid": "33064040",
+  "title": "Non-invasive diagnosis of endometriosis and moderate-severe endometriosis with serum CA125, endocan, YKL-40, and copeptin quadruple panel.",
+  "year": 2021,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "CA125",
+    "endocan",
+    "YKL-40",
+    "copeptin"
+  ],
+  "sample_type": "blood",
+  "n_cases": 70,
+  "n_controls": 70,
+  "sensitivity": 96.5,
+  "specificity": 84.6,
+  "reference_standard": null,
+  "evidence_quote": "The quadruple panel score had an AUC of 0.954, a sensitivity of 96.5% and specificity of 84.6% for prediction of moderate - severe endometriosis.",
+  "quote_verified": true
+}

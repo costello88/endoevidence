@@ -1,0 +1,17 @@
+{
+  "pmid": "29158158",
+  "title": "Magnetic Resonance Enterography to Assess Multifocal and Multicentric Bowel Endometriosis.",
+  "year": 2018,
+  "is_diagnostic_accuracy_study": false,
+  "biomarkers": [
+    "magnetic resonance enterography (MRE)"
+  ],
+  "sample_type": "imaging",
+  "n_cases": 47,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "colorectal resection (laparoscopically assisted or open)",
+  "evidence_quote": "CONCLUSION: MRE has better accuracy for diagnosing multifocal and multicentric bowel endometriosis than conventional MRI.",
+  "quote_verified": true
+}

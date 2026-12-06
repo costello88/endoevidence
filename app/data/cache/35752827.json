@@ -1,0 +1,17 @@
+{
+  "pmid": "35752827",
+  "title": "Exosomal tRF-Leu-AAG-001 derived from mast cell as a potential non-invasive diagnostic biomarker for endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "tRF-Leu-AAG-001"
+  ],
+  "sample_type": "other",
+  "n_cases": 26,
+  "n_controls": 25,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "It was found exosomal tRF-Leu-AAG-001 had high specificity and sensitivity for predicting the occurrence of ectopic disease.",
+  "quote_verified": true
+}

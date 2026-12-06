@@ -1,0 +1,18 @@
+{
+  "pmid": "39684780",
+  "title": "Single-Cell RNA Sequencing of PBMCs Identified Junction Plakoglobin (JUP) as Stratification Biomarker for Endometriosis.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "JUP",
+    "CA125"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 19,
+  "specificity": 100,
+  "reference_standard": null,
+  "evidence_quote": "When combined with CA125 (cancer antigen 125) JUP enhanced the specificity of endometriosis diagnosis from 89.13% (CA125 measured alone) to 100%. While sensitivity remains a challenge at 19%",
+  "quote_verified": true
+}

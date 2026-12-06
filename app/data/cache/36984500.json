@@ -1,0 +1,19 @@
+{
+  "pmid": "36984500",
+  "title": "How to Improve Non-Invasive Diagnosis of Endometriosis with Advanced Statistical Methods.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "painful periods",
+    "CA125",
+    "BMI"
+  ],
+  "sample_type": "blood",
+  "n_cases": 71,
+  "n_controls": 30,
+  "sensitivity": 88,
+  "specificity": 80,
+  "reference_standard": "diagnostic laparoscopy",
+  "evidence_quote": "The strongest impact on endometriosis prediction had information about painful periods, CA125 over 15 u/mL, and the lowest BMI, with a sensitivity of 0.8800 and a specificity of 0.8000, respectively.",
+  "quote_verified": true
+}

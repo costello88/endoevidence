@@ -1,0 +1,17 @@
+{
+  "pmid": "37409787",
+  "title": "Serum HSF1 is upregulated in endometriosis patients and serves as a potential diagnostic biomarker.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "HSF1"
+  ],
+  "sample_type": "blood",
+  "n_cases": 92,
+  "n_controls": 52,
+  "sensitivity": 91.3,
+  "specificity": 63.46,
+  "reference_standard": null,
+  "evidence_quote": "Receiver operating characteristic curve analysis demonstrated good diagnostic function for serum HSF1 (AUC: 0.857, sensitivity: 91.30%, specificity: 63.46%).",
+  "quote_verified": true
+}

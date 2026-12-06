@@ -1,0 +1,17 @@
+{
+  "pmid": "39116481",
+  "title": "Gene expression of aromatase, SF-1, and HSD17B2 in menstrual blood as noninvasive diagnostic biomarkers for endometriosis.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "aromatase"
+  ],
+  "sample_type": "other",
+  "n_cases": 20,
+  "n_controls": 20,
+  "sensitivity": 95,
+  "specificity": 90,
+  "reference_standard": "pathological diagnosis and pelvic ultrasound examination",
+  "evidence_quote": "The optimal cutoff value was determined to be >1.63 (sensitivity = 95 % and specificity = 90 %) for aromatase, >1.71 (sensitivity = 90 % and specificity = 80 %) for SF-1",
+  "quote_verified": true
+}

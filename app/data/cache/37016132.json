@@ -1,0 +1,17 @@
+{
+  "pmid": "37016132",
+  "title": "Self-report symptom-based endometriosis prediction using machine learning.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "self-report symptom questionnaire machine learning model"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 93,
+  "specificity": 95,
+  "reference_standard": null,
+  "evidence_quote": "The best performing model had AUC of 0.94, sensitivity of 0.93, and specificity of 0.95.",
+  "quote_verified": true
+}

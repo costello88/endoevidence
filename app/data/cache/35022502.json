@@ -1,0 +1,17 @@
+{
+  "pmid": "35022502",
+  "title": "Machine learning algorithms as new screening approach for patients with endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "machine learning algorithms based on 16 clinical and patient-based symptom features"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "We investigated the use of machine learning algorithms (MLA) in the diagnosis and screening of endometriosis based on 16 key clinical and patient-based symptom features.",
+  "quote_verified": true
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "34955008",
+  "title": "MicroRNA let-7: A promising non-invasive biomarker for diagnosing and treating external genital endometriosis.",
+  "year": 2021,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "let-7",
+    "mir-9",
+    "CA-125"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "laparoscopic surgical treatment with clinical and histological examination",
+  "evidence_quote": "MicroRNA let-7 had the best parameters (sensitivity, specificity, and predictive value of positive and negative results) among the biomarkers studied.",
+  "quote_verified": true
+}

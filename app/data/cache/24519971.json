@@ -1,0 +1,17 @@
+{
+  "pmid": "24519971",
+  "title": "In vivo study of endometriosis in mice by photoacoustic microscopy.",
+  "year": 2015,
+  "is_diagnostic_accuracy_study": false,
+  "biomarkers": [
+    "photoacoustic microscopy"
+  ],
+  "sample_type": "imaging",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "The statistical study also indicated PAM had high sensitivity and specificity in the diagnosis of EM in this animal study.",
+  "quote_verified": true
+}

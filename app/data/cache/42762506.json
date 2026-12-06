@@ -1,0 +1,17 @@
+{
+  "pmid": "42762506",
+  "title": "Estrogens hypersensitivity syndrome in endometriosis.",
+  "year": 2026,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Hsp90α"
+  ],
+  "sample_type": "blood",
+  "n_cases": 30,
+  "n_controls": 30,
+  "sensitivity": 93,
+  "specificity": 97,
+  "reference_standard": "laparoscopically confirmed diagnosis",
+  "evidence_quote": "ROC analysis indicated that the absolute increase in Hsp90α level of more than 8.6 ng/ml in patients with endometriosis has a sensitivity of 0.93 and a specificity of 0.97",
+  "quote_verified": true
+}

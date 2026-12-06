@@ -1,0 +1,17 @@
+{
+  "pmid": "30969738",
+  "title": "Prolactin concentration in various stages of endometriosis in infertile women.",
+  "year": 2019,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Prolactin"
+  ],
+  "sample_type": "blood",
+  "n_cases": 114,
+  "n_controls": 101,
+  "sensitivity": 64,
+  "specificity": 63,
+  "reference_standard": null,
+  "evidence_quote": "Prolactin values with a cut off set at 17.5 ng/mL had a sensitivity of 0.64 and specificity of 0.63 in segregating subjects with and without endometriosis.",
+  "quote_verified": true
+}

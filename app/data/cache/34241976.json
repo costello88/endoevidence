@@ -1,0 +1,18 @@
+{
+  "pmid": "34241976",
+  "title": "MRI sliding sign: Using MRI to assess rectouterine mobility in pelvic endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": false,
+  "biomarkers": [
+    "MRI sliding sign",
+    "T2-weighted MRI motion sequence"
+  ],
+  "sample_type": "imaging",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 90,
+  "specificity": null,
+  "reference_standard": "contemporaneous transvaginal ultrasound (TVUS) reporting on pelvic organ mobility",
+  "evidence_quote": "Consensus MRI had 90% sensitivity (95% CI 73-98%) for pelvic immobility at TVUS (absent sliding sign).",
+  "quote_verified": true
+}

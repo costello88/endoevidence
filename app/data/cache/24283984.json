@@ -1,0 +1,19 @@
+{
+  "pmid": "24283984",
+  "title": "Evaluation of elevated urinary enolase I levels in patients with endometriosis.",
+  "year": 2014,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "urinary enolase I",
+    "NNE-Cr",
+    "serum CA-125"
+  ],
+  "sample_type": "urine",
+  "n_cases": 39,
+  "n_controls": 20,
+  "sensitivity": 76.9,
+  "specificity": 85,
+  "reference_standard": "histologically confirmed endometriosis",
+  "evidence_quote": "the area under the curve was 0.821 (95% confidence interval 0.713-0.928) with sensitivity and specificity of 76.9% and 85.0%, respectively.",
+  "quote_verified": true
+}

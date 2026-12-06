@@ -1,0 +1,17 @@
+{
+  "pmid": "42117195",
+  "title": "Interleukin-6 and hormonal biomarker profiles in Moroccan women with endometriosis.",
+  "year": 2026,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "IL-6"
+  ],
+  "sample_type": "blood",
+  "n_cases": 112,
+  "n_controls": 112,
+  "sensitivity": 91.1,
+  "specificity": 80.4,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "IL-6 demonstrated the highest diagnostic performance, with an area under the curve of 0.952, a sensitivity of 91.1%, and a specificity of 80.4%.",
+  "quote_verified": true
+}

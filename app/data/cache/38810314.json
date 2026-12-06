@@ -1,0 +1,20 @@
+{
+  "pmid": "38810314",
+  "title": "Metabolic profile of follicular fluid in patients with ovarian endometriosis undergoing IVF: a pilot study.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "8-hydroxy-2-deoxyguanosine",
+    "biotin",
+    "n-acetyl-L-methionine",
+    "n-methylnicotinamide"
+  ],
+  "sample_type": "other",
+  "n_cases": 19,
+  "n_controls": 23,
+  "sensitivity": 94.7,
+  "specificity": 95.7,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "Receiver operating characteristic analysis confirmed the value of these parameters in diagnosing endometriosis, with sensitivity of 94.7% and specificity of 95.7%.",
+  "quote_verified": true
+}

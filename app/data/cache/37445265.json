@@ -1,0 +1,17 @@
+{
+  "pmid": "37445265",
+  "title": "Predictive Model for the Non-Invasive Diagnosis of Endometriosis Based on Clinical Parameters.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "decision tree based on clinical parameters and questionnaires"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 90.4,
+  "specificity": 75,
+  "reference_standard": "histological examination after operation",
+  "evidence_quote": "A decision tree was developed, resulting in 0.904 sensitivity, 0.750 specificity, 0.874 positive predictive values (PPV), 0.802 negative predictive values (NPV), 28.235 odds ratio (OR), and 4.423 relative risks (RR).",
+  "quote_verified": true
+}

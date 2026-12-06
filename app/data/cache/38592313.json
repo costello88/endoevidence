@@ -1,0 +1,18 @@
+{
+  "pmid": "38592313",
+  "title": "Determination of Serum Arginase-1 Concentrations and Serum Arginase Activity for the Non-Invasive Diagnosis of Endometriosis.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Arg-1",
+    "arginase activity"
+  ],
+  "sample_type": "blood",
+  "n_cases": 105,
+  "n_controls": 75,
+  "sensitivity": 90,
+  "specificity": 81,
+  "reference_standard": null,
+  "evidence_quote": "The threshold for differentiation between endometriosis patients and healthy non-operated controls was 42.3 ng/mL, with a sensitivity of 90% and specificity of 81%.",
+  "quote_verified": true
+}

@@ -1,0 +1,19 @@
+{
+  "pmid": "37857147",
+  "title": "New class of RNA biomarker for endometriosis diagnosis: The potential of salivary piRNA expression.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "piR-004153",
+    "piR-001918",
+    "piR-020401"
+  ],
+  "sample_type": "saliva",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "Saliva samples from 200 patients were analyzed in order to evaluate human piRNA expression using the piRNA bank.",
+  "quote_verified": true
+}

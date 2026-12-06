@@ -1,0 +1,19 @@
+{
+  "pmid": "31875014",
+  "title": "Raman spectroscopy as a non-invasive diagnostic technique for endometriosis.",
+  "year": 2019,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Raman spectroscopy",
+    "PCA",
+    "kNN-weighted"
+  ],
+  "sample_type": "blood",
+  "n_cases": 49,
+  "n_controls": 45,
+  "sensitivity": 80.5,
+  "specificity": 89.7,
+  "reference_standard": null,
+  "evidence_quote": "kNN-weighted gave the best classification model with sensitivity and specificity values of 80.5% and 89.7%, respectively.",
+  "quote_verified": true
+}

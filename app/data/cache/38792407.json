@@ -1,0 +1,18 @@
+{
+  "pmid": "38792407",
+  "title": "Gastrointestinal Myoelectrical Activity (GIMA) Biomarker for Noninvasive Diagnosis of Endometriosis.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "GIMA biomarkers",
+    "electroviscerography (EVG)"
+  ],
+  "sample_type": "other",
+  "n_cases": 43,
+  "n_controls": 62,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "surgical/histological confirmation",
+  "evidence_quote": "GIMA biomarker threshold scoring demonstrated 95%/91% sensitivity and PPV, 96%/95% specificity and NPV, and a C-statistic of >99%/98%, respectively, for age subsets.",
+  "quote_verified": true
+}

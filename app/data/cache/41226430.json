@@ -1,0 +1,17 @@
+{
+  "pmid": "41226430",
+  "title": "Serum Galectin-1 as a Diagnostic Biomarker in Endometriosis: A Prospective Longitudinal Study.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Galectin-1"
+  ],
+  "sample_type": "blood",
+  "n_cases": 80,
+  "n_controls": 15,
+  "sensitivity": 91.3,
+  "specificity": 46.7,
+  "reference_standard": null,
+  "evidence_quote": "ROC analysis yielded a modest diagnostic performance (AUC 0.692; p = 0.011) with high sensitivity (91.3%) and excellent negative predictive value (96.8%) but low specificity (46.7%) at a study-derived threshold (>14.06 ng/mL).",
+  "quote_verified": true
+}

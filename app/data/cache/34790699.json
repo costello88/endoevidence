@@ -1,0 +1,18 @@
+{
+  "pmid": "34790699",
+  "title": "Identification and Analysis of Potential Autophagy-Related Biomarkers in Endometriosis by WGCNA.",
+  "year": 2021,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "EZH2",
+    "RND3"
+  ],
+  "sample_type": "endometrial",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "they also showed higher specificity and sensitivity by the receiver operating characteristic analysis and Spearman correlation analysis for the diagnosis of endometriosis.",
+  "quote_verified": true
+}

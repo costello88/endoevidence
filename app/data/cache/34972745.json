@@ -1,0 +1,17 @@
+{
+  "pmid": "34972745",
+  "title": "Endometriosis: A Retrospective Analysis on Diagnostic Data in a Cohort of 4,401 Patients.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "MRI"
+  ],
+  "sample_type": "imaging",
+  "n_cases": 4401,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "laparoscopy with histological findings",
+  "evidence_quote": "MRI is the most sensitive and specific diagnostic system for ovarian lesions, but poor in sensitivity and specificity for deep endometriosis lesions",
+  "quote_verified": true
+}

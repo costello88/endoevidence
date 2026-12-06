@@ -1,0 +1,17 @@
+{
+  "pmid": "42574934",
+  "title": "Salivary microRNA testing for endometriosis: clinical evaluation in an endometriosis center.",
+  "year": 2026,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "Endotest©"
+  ],
+  "sample_type": "saliva",
+  "n_cases": 120,
+  "n_controls": null,
+  "sensitivity": 78,
+  "specificity": 33,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "Compared to laparoscopy, preoperative Endotest© showed an accuracy of 73%, with sensitivity of 78% and specificity of 33% in this highly preselected patient cohort.",
+  "quote_verified": true
+}

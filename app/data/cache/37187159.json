@@ -1,0 +1,17 @@
+{
+  "pmid": "37187159",
+  "title": "TGFBI as a candidate biomarker for non-invasive diagnosis of early-stage endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "TGFBI"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 61,
+  "specificity": 83,
+  "reference_standard": "laparoscopic findings (histological confirmation lacking for some validation patients)",
+  "evidence_quote": "TGFBI exhibited good diagnostic potential for early-stage endometriosis (revised American Society for Reproductive Medicine stage I-II), with an AUC value of 0.74, sensitivity of 61% and specificity of 83%",
+  "quote_verified": true
+}

@@ -1,0 +1,17 @@
+{
+  "pmid": "38677096",
+  "title": "Saliva-based microRNA diagnostic signature for the superficial peritoneal endometriosis phenotype.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "saliva-based miRNA signature (89 miRNAs)"
+  ],
+  "sample_type": "saliva",
+  "n_cases": 153,
+  "n_controls": null,
+  "sensitivity": 100,
+  "specificity": 100,
+  "reference_standard": "laparoscopy and/or MRI",
+  "evidence_quote": "After validation, the best model, representing the most accurate signature had a 100 % sensitivity, specificity, and AUC.",
+  "quote_verified": true
+}

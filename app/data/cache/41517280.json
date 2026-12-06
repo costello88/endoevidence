@@ -1,0 +1,18 @@
+{
+  "pmid": "41517280",
+  "title": "Non-Invasive Diagnosis of Endometriosis by Questionnaires in Patients Using Contraception.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "questionnaires",
+    "decision tree"
+  ],
+  "sample_type": null,
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 92.4,
+  "specificity": 91.7,
+  "reference_standard": "histological examination",
+  "evidence_quote": "A decision tree yielded a sensitivity of 0.924, a specificity of 0.917, a positive predictive value (PPV) of 0.924, a negative predictive value (NPV) of 0.917",
+  "quote_verified": true
+}

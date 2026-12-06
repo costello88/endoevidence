@@ -1,0 +1,18 @@
+{
+  "pmid": "34919760",
+  "title": "Accuracy of sonography for non-invasive detection of ovarian and deep endometriosis using #Enzian classification: prospective multicenter diagnostic accuracy study.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "transvaginal sonography",
+    "transabdominal sonography"
+  ],
+  "sample_type": "imaging",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": "surgical assessment (radical surgery) using the #Enzian classification",
+  "evidence_quote": "The localization and severity of endometriotic lesions/adhesions, as described and classified according to the #Enzian classification, can be diagnosed accurately and non-invasively using TVS/TAS.",
+  "quote_verified": true
+}

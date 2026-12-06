@@ -1,0 +1,17 @@
+{
+  "pmid": "40053518",
+  "title": "Diagnostic accuracy of plasma microRNA as a potential biomarker for detection of endometriosis.",
+  "year": 2025,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "miR-340"
+  ],
+  "sample_type": "blood",
+  "n_cases": 25,
+  "n_controls": 25,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "The area under the curve (AUC) was reported between 0.619 (miR-135a) and 0.846 (miR-340).",
+  "quote_verified": true
+}

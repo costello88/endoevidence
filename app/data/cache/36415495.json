@@ -1,0 +1,17 @@
+{
+  "pmid": "36415495",
+  "title": "Brain Derived Neurotrophic Factor as a Non-invasive Biomarker for Detection of Endometriosis.",
+  "year": 2022,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "BDNF"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 66.7,
+  "specificity": 64.3,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "Using a cut-off value of 27.06 pg/ml, the sensitivity and specificity were reported to be 66.7% and 64.3%, respectively.",
+  "quote_verified": true
+}

@@ -1,0 +1,17 @@
+{
+  "pmid": "37926974",
+  "title": "Diagnosis of superficial endometriosis on transvaginal ultrasound by visualization of peritoneum of pouch of Douglas.",
+  "year": 2024,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "transvaginal ultrasound assessment of pouch of Douglas peritoneum"
+  ],
+  "sample_type": "imaging",
+  "n_cases": 33,
+  "n_controls": 43,
+  "sensitivity": 51.5,
+  "specificity": 94,
+  "reference_standard": "laparoscopy",
+  "evidence_quote": "SE was correctly detected on TVS in 17/33 patients, with a sensitivity of 51.5% (95% CI, 33.5-69.2%), specificity of 94.0% (95% CI, 85.4-98.4%)",
+  "quote_verified": true
+}

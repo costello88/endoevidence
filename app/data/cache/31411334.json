@@ -1,0 +1,19 @@
+{
+  "pmid": "31411334",
+  "title": "Plasma miRNAs as biomarkers for endometriosis.",
+  "year": 2019,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "hsa-miR-125b-5p",
+    "hsa-miR-28-5p",
+    "hsa-miR-29a-3p"
+  ],
+  "sample_type": "blood",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 78,
+  "specificity": 37,
+  "reference_standard": null,
+  "evidence_quote": "Only the model for minimal-mild endometriosis (Model 2: hsa-miR-125b-5p, hsa-miR-28-5p and hsa-miR-29a-3p) had diagnostic power above chance performance in the independent validation (AUC = 60%) with an acceptable sensitivity (78%) but poor specificity (37%).",
+  "quote_verified": true
+}

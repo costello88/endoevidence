@@ -1,0 +1,18 @@
+{
+  "pmid": "36660246",
+  "title": "Identification and Analysis of Potential Immune-Related Biomarkers in Endometriosis.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "C3",
+    "VCAM1"
+  ],
+  "sample_type": "endometrial",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "Finally, C3 and VCAM1 were highly expressed in endometriosis tissue samples compared with controls and may be potential biomarkers of endometriosis, which are helpful for the early diagnosis of endometriosis.",
+  "quote_verified": true
+}

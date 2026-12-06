@@ -1,0 +1,17 @@
+{
+  "pmid": "20003789",
+  "title": "[Establishment of endometriosis diagnostic model using plasma protein profiling].",
+  "year": 2009,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "three protein peaks with molecular weight of 3,956,000, 11,710,000 and 6,986,000"
+  ],
+  "sample_type": "blood",
+  "n_cases": 36,
+  "n_controls": 35,
+  "sensitivity": 92,
+  "specificity": 83,
+  "reference_standard": null,
+  "evidence_quote": "The diagnostic model composed of three protein peaks with the molecular weight of 3,956,000, 11,710,000 and 6,986,000 showed a sensitivity of 92% and specificity of 83%.",
+  "quote_verified": true
+}

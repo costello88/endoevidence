@@ -1,0 +1,17 @@
+{
+  "pmid": "37629276",
+  "title": "Use of the Free Endometriosis Risk Advisor App as a Non-Invasive Screening Test for Endometriosis in Patients with Chronic Pelvic Pain and/or Unexplained Infertility.",
+  "year": 2023,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "EndoRA score"
+  ],
+  "sample_type": "other",
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": 93.1,
+  "specificity": 5.9,
+  "reference_standard": null,
+  "evidence_quote": "The results demonstrated that the EndoRA score exhibited a high sensitivity of 93.1% but a low specificity of 5.9% in detecting endometriosis.",
+  "quote_verified": true
+}

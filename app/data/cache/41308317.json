@@ -1,0 +1,19 @@
+{
+  "pmid": "41308317",
+  "title": "Detection of peritoneal, ovarian, and bowel endometriosis using FTIR spectroscopy and machine learning.",
+  "year": 2026,
+  "is_diagnostic_accuracy_study": true,
+  "biomarkers": [
+    "FTIR spectroscopy",
+    "XGBoost",
+    "Boruta-selected spectral intervals"
+  ],
+  "sample_type": null,
+  "n_cases": null,
+  "n_controls": null,
+  "sensitivity": null,
+  "specificity": null,
+  "reference_standard": null,
+  "evidence_quote": "Feature selection with Boruta significantly improved performance, increasing accuracies to 0.93, 0.88, and 0.90, respectively, and enhancing sensitivity, specificity, precision, F1 score, MCC, and ROC AUC across all datasets.",
+  "quote_verified": true
+}
