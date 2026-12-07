@@ -103,10 +103,10 @@
   </section>
 
   <section id="markersView" hidden>
-    <p class="note"><strong>Raw count, not a meta-analysis.</strong> Biomarker names are AI-extracted and grouped only by exact name (ignoring case), so spelling variants are counted separately. Ranges are the lowest and highest values reported across different studies, populations and cut-offs. They are not pooled estimates.</p>
+    <p class="note"><strong>Raw count, not a meta-analysis.</strong> Biomarker names are AI-extracted and grouped by name after ignoring case, punctuation and a leading "serum", "plasma", "urinary" or "salivary". Ranges use only studies that tested the marker on its own; a result for a multi-marker panel is never shown as one marker's accuracy. Ranges span different populations and cut-offs and are not pooled estimates.</p>
     <div class="wrap">
       <table>
-        <thead><tr><th scope="col">Biomarker (as extracted)</th><th scope="col" class="num">Studies</th><th scope="col" class="num">Sensitivity % range</th><th scope="col" class="num">Specificity % range</th><th scope="col">PMIDs</th></tr></thead>
+        <thead><tr><th scope="col">Biomarker (as extracted)</th><th scope="col" class="num">Studies</th><th scope="col" class="num">Alone / in a panel</th><th scope="col" class="num">Sensitivity % (alone)</th><th scope="col" class="num">Specificity % (alone)</th><th scope="col">PMIDs</th></tr></thead>
         <tbody id="markerRows"></tbody>
       </table>
       <div class="empty" id="markerEmpty" hidden>No biomarker name appears in 2 or more studies.</div>
@@ -125,9 +125,9 @@ const dash = r => r.is_diagnostic_accuracy_study
   : el('span', { className: 'null', textContent: 'n/a', title: 'Not a diagnostic accuracy study for endometriosis, so test fields are hidden' });
 // Rows that are not endometriosis diagnostic accuracy studies never show (or sort/filter/export) test fields:
 // the model sometimes fills them from an unrelated test in the abstract.
-const view = r => r.is_diagnostic_accuracy_study ? r : { ...r, biomarkers: [], sample_type: null, sensitivity: null, specificity: null };
+const view = r => r.is_diagnostic_accuracy_study ? r : { ...r, biomarkers: [], sample_type: null, sensitivity: null, specificity: null, n_cases: null, n_controls: null, reference_standard: null, evidence_quote: '' };
 const pubmed = r => `https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/`;
-let records = [], shown = [], sort = { key: 'sensitivity', dir: -1 };
+let records = [], shown = [], sort = { key: 'n', dir: -1 };
 const sortVal = (r, k) => k === 'n' ? (r.n_cases == null && r.n_controls == null ? null : (r.n_cases ?? 0) + (r.n_controls ?? 0)) : r[k];
 const card = (n, label) => el('div', { className: 'cardx' }, el('b', { textContent: n }), el('span', { textContent: label }));
 
@@ -143,7 +143,7 @@ function writeUrl() {
   const p = new URLSearchParams();
   for (const id of ['q', 'marker', 'sample']) if ($(id).value.trim()) p.set(id, $(id).value.trim());
   if (!$('accOnly').checked) p.set('all', '1');
-  if (sort.key !== 'sensitivity' || sort.dir !== -1) { p.set('sort', sort.key); p.set('dir', sort.dir === 1 ? 'asc' : 'desc'); }
+  if (sort.key !== 'n' || sort.dir !== -1) { p.set('sort', sort.key); p.set('dir', sort.dir === 1 ? 'asc' : 'desc'); }
   if (!$('markersView').hidden) p.set('view', 'biomarkers');
   history.replaceState(null, '', p.size ? `?${p}` : location.pathname);
 }
@@ -225,15 +225,18 @@ $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('de
 
 function renderMarkers() {
   const groups = new Map();
-  for (const r of records) for (const name of new Set(r.biomarkers.map(b => b.trim().toLowerCase()))) {
-    const g = groups.get(name) ?? groups.set(name, { label: r.biomarkers.find(b => b.trim().toLowerCase() === name), recs: [] }).get(name);
+  const norm = b => b.toLowerCase().replace(/^s*(serum|plasma|urinary|salivary)s+/, '').replace(/[^a-z0-9]/g, '');
+  for (const r of records) for (const name of new Set(r.biomarkers.map(norm).filter(Boolean))) {
+    const g = groups.get(name) ?? groups.set(name, { label: r.biomarkers.find(b => norm(b) === name), recs: [] }).get(name);
     g.recs.push(r);
   }
-  const range = (recs, k) => { const xs = recs.map(r => r[k]).filter(x => x != null); return xs.length ? (xs.length === 1 ? `${xs[0]} (1 study)` : `${Math.min(...xs)} – ${Math.max(...xs)}`) : 'not reported'; };
+  const alone = recs => recs.filter(r => r.biomarkers.length === 1);
+  const range = (recs, k) => { const xs = alone(recs).map(r => r[k]).filter(x => x != null); return xs.length ? (xs.length === 1 ? `${xs[0]} (1 study)` : `${Math.min(...xs)} – ${Math.max(...xs)}`) : (alone(recs).length ? 'not reported' : 'panels only'); };
   const rep = [...groups.values()].filter(g => g.recs.length >= 2).sort((a, b) => b.recs.length - a.recs.length || a.label.localeCompare(b.label));
   $('markerRows').replaceChildren(...rep.map(g => el('tr', {},
     el('td', {}, el('span', { className: 'tag', textContent: g.label })),
     el('td', { className: 'num', textContent: g.recs.length }),
+    el('td', { className: 'num', textContent: `${alone(g.recs).length} / ${g.recs.length - alone(g.recs).length}` }),
     el('td', { className: 'num', textContent: range(g.recs, 'sensitivity') }),
     el('td', { className: 'num', textContent: range(g.recs, 'specificity') }),
     el('td', {}, ...g.recs.flatMap(r => [el('a', { href: pubmed(r), target: '_blank', rel: 'noopener', textContent: r.pmid }), ' '])))));
